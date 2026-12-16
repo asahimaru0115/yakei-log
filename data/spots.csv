@@ -1,0 +1,860 @@
+﻿名前,住所,緯度,経度,関連URL,行った,行った日,メモ
+函館山,北海道函館市,41.7592,140.6972,https://www.yakei-isan.jp/spot/detail.php?id=1|https://yakei.jp/japan/spot.php?i=hakodate,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+藻岩山,北海道札幌市,43.0231,141.3136,https://www.yakei-isan.jp/spot/detail.php?id=2,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+毛無山,北海道小樽市,43.1488,140.9970,https://www.yakei-isan.jp/spot/detail.php?id=3,,,日本夜景遺産（自然夜景遺産）
+測量山,北海道室蘭市,42.3221,140.9415,https://www.yakei-isan.jp/spot/detail.php?id=4,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+天狗山,北海道小樽市,43.1722,140.9622,https://www.yakei-isan.jp/spot/detail.php?id=5,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+幌見峠展望駐車場,北海道札幌市,43.0305,141.2864,https://www.yakei-isan.jp/spot/detail.php?id=6,,,日本夜景遺産（自然夜景遺産）
+祝津公園展望台,北海道室蘭市,42.3367,140.9357,https://www.yakei-isan.jp/spot/detail.php?id=7,,,日本夜景遺産（自然夜景遺産）
+旭山記念公園,北海道札幌市,43.0392,141.3102,https://www.yakei-isan.jp/spot/detail.php?id=8,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+稚内公園,北海道稚内市,45.4168,141.6572,https://www.yakei-isan.jp/spot/detail.php?id=9,,,日本夜景遺産（自然夜景遺産）
+大倉山ジャンプ競技場（札幌大倉山展望台）,北海道札幌市,43.0506,141.2808,https://www.yakei-isan.jp/spot/detail.php?id=10,,,日本夜景遺産（自然夜景遺産）
+円山展望台,北海道岩内郡,42.9490,140.4941,https://www.yakei-isan.jp/spot/detail.php?id=11,,,日本夜景遺産（自然夜景遺産）
+JRタワー展望室T38,北海道札幌市,43.0681,141.3502,https://www.yakei-isan.jp/spot/detail.php?id=12,,,日本夜景遺産（施設型夜景遺産） / 夜景100選
+さっぽろテレビ塔,北海道札幌市,43.0610,141.3516,https://www.yakei-isan.jp/spot/detail.php?id=13,,,日本夜景遺産（施設型夜景遺産）
+白鳥大橋,北海道室蘭市,42.3566,140.9238,https://www.yakei-isan.jp/spot/detail.php?id=14,,,日本夜景遺産（ライトアップ夜景遺産） / 夜景100選
+小樽運河,北海道小樽市,43.1980,141.0001,https://www.yakei-isan.jp/spot/detail.php?id=15|https://yakei.jp/japan/spot.php?i=otaru,,,日本夜景遺産（ライトアップ夜景遺産） / yakei.jp掲載
+さっぽろホワイトイルミネーション,北海道札幌市,43.0608,141.3523,https://www.yakei-isan.jp/spot/detail.php?id=16,,,日本夜景遺産（ライトアップ夜景遺産）
+層雲峡温泉 氷瀑まつり,北海道上川郡,43.7266,142.9458,https://www.yakei-isan.jp/spot/detail.php?id=17,,,日本夜景遺産（ライトアップ夜景遺産）
+室蘭観光道路（地球岬展望台・トッカリショ展望台・潮見公園展望台）,北海道室蘭市,42.3318,140.9543,https://www.yakei-isan.jp/spot/detail.php?id=242,,,日本夜景遺産（自然夜景遺産）
+ニコラス展望タワー,北海道旭川市,43.7498,142.2658,https://www.yakei-isan.jp/spot/detail.php?id=243,,,日本夜景遺産（施設型夜景遺産）
+まなぼっと幣舞 展望室,北海道釧路市,42.9780,144.3816,https://www.yakei-isan.jp/spot/detail.php?id=244,,,日本夜景遺産（施設型夜景遺産）
+モエレ沼公園,北海道札幌市,43.1223,141.4214,https://www.yakei-isan.jp/spot/detail.php?id=263,,,日本夜景遺産（自然夜景遺産）
+漁火公園,北海道函館市,41.7590,140.7049,https://yakei.jp/japan/spot.php?i=isaribi,,,yakei.jp掲載
+五稜郭タワー,北海道函館市,41.7947,140.7539,https://yakei.jp/japan/spot.php?i=goryokaku,,,yakei.jp掲載
+元町公園,北海道函館市,41.7653,140.7092,https://yakei.jp/japan/spot.php?i=motomachi-hakodate,,,yakei.jp掲載
+八幡坂,北海道函館市,41.7638,140.7117,https://yakei.jp/japan/spot.php?i=hachimanzaka,,,yakei.jp掲載
+船見公園,北海道函館市,41.7669,140.7021,https://yakei.jp/japan/spot.php?i=funami,,,yakei.jp掲載
+金森赤レンガ倉庫,北海道函館市,41.7669,140.7167,https://yakei.jp/japan/spot.php?i=kanemori,,,yakei.jp掲載
+函館西波止場,北海道函館市,41.7665,140.7151,https://yakei.jp/japan/spot.php?i=west-hatoba,,,yakei.jp掲載
+函館どつく,北海道函館市,41.7814,140.7048,https://yakei.jp/japan/spot.php?i=hakodate-bentencho,,,yakei.jp掲載
+啄木小公園,北海道函館市,41.7725,140.7544,https://yakei.jp/japan/spot.php?i=takuboku,,,yakei.jp掲載
+赤川桔梗線,北海道函館市,41.8551,140.7559,https://yakei.jp/japan/spot.php?i=akagawa,,,yakei.jp掲載
+桔梗町,北海道函館市,41.8646,140.7474,https://yakei.jp/japan/spot.php?i=kikyou,,,yakei.jp掲載
+十勝が丘公園,北海道河東郡音更町,,,https://crexgroup.com/ja/travel/niche/japan-top-100-night-views/,,,夜景100選
+釜臥山,青森県むつ市,41.2780,141.1189,https://www.yakei-isan.jp/spot/detail.php?id=18|https://yakei.jp/japan/spot.php?i=kamahuse,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+観光物産館アスパム,青森県青森市,40.8295,140.7387,https://www.yakei-isan.jp/spot/detail.php?id=27|https://yakei.jp/japan/spot.php?i=aspm,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+弘前城雪灯籠まつり,青森県弘前市,40.6053,140.4627,https://www.yakei-isan.jp/spot/detail.php?id=29,,,日本夜景遺産（歴史文化夜景遺産）
+八戸三社大祭,青森県八戸市,40.5089,141.4851,https://www.yakei-isan.jp/spot/detail.php?id=31,,,日本夜景遺産（歴史文化夜景遺産）
+青森ねぶた祭,青森県青森市,40.8238,140.7380,https://www.yakei-isan.jp/spot/detail.php?id=32,,,日本夜景遺産（歴史文化夜景遺産）
+弘前公園 夜桜ライトアップ,青森県弘前市,40.6076,140.4621,https://www.yakei-isan.jp/spot/detail.php?id=245,,,日本夜景遺産（ライトアップ夜景遺産）
+青森ベイプロムナード,青森県青森市,40.8360,140.7416,https://www.yakei-isan.jp/spot/detail.php?id=311,,,日本夜景遺産（自然夜景遺産）
+ホテルヴィラシティ雲谷,青森県青森市,40.7373,140.7875,https://yakei.jp/japan/spot.php?i=moyahills,,,yakei.jp掲載
+健康の森展望台,青森県青森市,40.7197,140.5760,https://yakei.jp/japan/spot.php?i=kenkounomori,,,yakei.jp掲載
+八甲田山,青森県青森市,40.6755,140.8588,https://yakei.jp/japan/spot.php?i=hakkoda-ropeway,,,yakei.jp掲載
+志賀坊高原 展望広場,青森県平川市,40.5642,140.6256,https://yakei.jp/japan/spot.php?i=shigabo,,,yakei.jp掲載
+自然の森,青森県平川市,40.6046,140.6155,https://yakei.jp/japan/spot.php?i=shizennomori,,,yakei.jp掲載
+黒石観光りんご園,青森県黒石市,40.6110,140.6322,https://yakei.jp/japan/spot.php?i=kanko-apple,,,yakei.jp掲載
+大鰐国際スキー場,青森県南津軽郡大鰐町,40.5048,140.5699,https://yakei.jp/japan/spot.php?i=oowani,,,yakei.jp掲載
+茶臼館展望台,青森県南津軽郡大鰐町,40.5179,140.5737,https://yakei.jp/japan/spot.php?i=chausukan,,,yakei.jp掲載
+むつ湾展望台,青森県むつ市,41.3053,141.1158,https://yakei.jp/japan/spot.php?i=mutsuwan,,,yakei.jp掲載
+グレットタワーみなと,青森県八戸市,40.5279,141.5215,https://yakei.jp/japan/spot.php?i=guretto,,,yakei.jp掲載
+岩山公園,岩手県盛岡市,39.7025,141.1796,https://www.yakei-isan.jp/spot/detail.php?id=20|https://yakei.jp/japan/spot.php?i=iwayama,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+めがね橋（宮守川橋梁）,岩手県遠野市,39.3464,141.3471,https://www.yakei-isan.jp/spot/detail.php?id=246,,,日本夜景遺産（ライトアップ夜景遺産）
+錦秋湖大滝ライトアップ（湯田貯砂ダム）,岩手県和賀郡西和賀町,39.3098,140.7825,https://www.yakei-isan.jp/spot/detail.php?id=247,,,日本夜景遺産（ライトアップ夜景遺産）
+愛宕山記念公園,岩手県盛岡市,39.7140,141.1615,https://yakei.jp/japan/spot.php?i=atagoyamakinen,,,yakei.jp掲載
+マリオス,岩手県盛岡市,39.7014,141.1337,https://yakei.jp/japan/spot.php?i=marios,,,yakei.jp掲載
+中央公園,岩手県盛岡市,39.6932,141.1280,https://yakei.jp/japan/spot.php?i=chuopark,,,yakei.jp掲載
+高松配水場前,岩手県盛岡市,39.7249,141.1439,https://yakei.jp/japan/spot.php?i=takamatsu,,,yakei.jp掲載
+アップルロード,岩手県盛岡市,39.6803,141.1754,https://yakei.jp/japan/spot.php?i=apple,,,yakei.jp掲載
+鍋倉公園,岩手県遠野市,39.3263,141.5286,https://yakei.jp/japan/spot.php?i=nabekura,,,yakei.jp掲載
+高清水山展望台,岩手県遠野市,39.3581,141.5024,https://yakei.jp/japan/spot.php?i=takashimizu_tono,,,yakei.jp掲載
+城山公園,岩手県紫波郡紫波町,39.5657,141.1724,https://yakei.jp/japan/spot.php?i=shiroyama-iwate,,,yakei.jp掲載
+新山展望台,岩手県紫波郡紫波町,39.5387,141.0838,https://yakei.jp/japan/spot.php?i=niiyama,,,yakei.jp掲載
+飛勢城趾,岩手県北上市,39.3305,141.1386,https://yakei.jp/japan/spot.php?i=tobase,,,yakei.jp掲載
+男山,岩手県北上市,39.2628,141.1257,https://yakei.jp/japan/spot.php?i=otokoyama-kitakami,,,yakei.jp掲載
+仙台城跡,宮城県仙台市,38.2528,140.8540,https://www.yakei-isan.jp/spot/detail.php?id=22,,,日本夜景遺産（自然夜景遺産）
+SENDAI光のページェント,宮城県仙台市,38.2659,140.8678,https://www.yakei-isan.jp/spot/detail.php?id=24,,,日本夜景遺産（ライトアップ夜景遺産）
+SS30,宮城県仙台市,38.2562,140.8748,https://www.yakei-isan.jp/spot/detail.php?id=28|https://yakei.jp/japan/spot.php?i=ss30,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載 / 夜景100選
+石巻川開き祭り,宮城県石巻市,38.4314,141.3042,https://www.yakei-isan.jp/spot/detail.php?id=38,,,日本夜景遺産（歴史文化夜景遺産）
+仙台七夕まつり,宮城県仙台市,38.2605,140.8698,https://www.yakei-isan.jp/spot/detail.php?id=39,,,日本夜景遺産（歴史文化夜景遺産）
+鳴子ダム,宮城県大崎市,38.7537,140.6887,https://www.yakei-isan.jp/spot/detail.php?id=264,,,日本夜景遺産（ライトアップ夜景遺産）
+瑞鳳殿,宮城県仙台市,38.2505,140.8641,https://www.yakei-isan.jp/spot/detail.php?id=299,,,日本夜景遺産（ライトアップ夜景遺産）
+仙台・青葉まつり 宵まつり,宮城県仙台市,38.2654,140.8610,https://www.yakei-isan.jp/spot/detail.php?id=300,,,日本夜景遺産（歴史文化夜景遺産）
+仙台大観音,宮城県仙台市,38.3007,140.8211,https://www.yakei-isan.jp/spot/detail.php?id=302,,,日本夜景遺産（施設型夜景遺産）
+AER展望テラス,宮城県仙台市,38.2627,140.8792,https://www.yakei-isan.jp/spot/detail.php?id=312|https://yakei.jp/japan/spot.php?i=are,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+仙台・3大タワーライトアップ,宮城県仙台市,38.2375,140.8704,https://www.yakei-isan.jp/spot/detail.php?id=313,,,日本夜景遺産（ライトアップ夜景遺産）
+青葉城址(仙台城),宮城県仙台市青葉区,38.2534,140.8566,https://yakei.jp/japan/spot.php?i=aobajyo,,,yakei.jp掲載
+瞑想の松 展望台,宮城県仙台市青葉区,38.2857,140.8836,https://yakei.jp/japan/spot.php?i=meiso,,,yakei.jp掲載
+国見峠,宮城県仙台市青葉区,38.2841,140.8285,https://yakei.jp/japan/spot.php?i=kunimi,,,yakei.jp掲載
+愛宕神社,宮城県仙台市太白区,38.2458,140.8759,https://yakei.jp/japan/spot.php?i=atago_sendai,,,yakei.jp掲載
+泉ヶ岳,宮城県仙台市泉区,38.3903,140.7224,https://yakei.jp/japan/spot.php?i=izumigaoka,,,yakei.jp掲載
+仙台空港 展望デッキ「スマイルテラス」,宮城県名取市,38.1383,140.9297,https://yakei.jp/japan/spot.php?i=sendai-airport,,,yakei.jp掲載
+那智が丘 展望台,宮城県名取市,38.1910,140.8362,https://yakei.jp/japan/spot.php?i=natigaoka,,,yakei.jp掲載
+那智が丘,宮城県名取市,38.1913,140.8390,https://yakei.jp/japan/spot.php?i=natigaoka-3chome,,,yakei.jp掲載
+海の見える丘公園,宮城県名取市,38.2049,140.8282,https://yakei.jp/japan/spot.php?i=uminomieru,,,yakei.jp掲載
+熊野那智神社,宮城県名取市,38.1874,140.8389,https://yakei.jp/japan/spot.php?i=kumano-nachi,,,yakei.jp掲載
+大高森（松島四大観 壮観）,宮城県東松島市宮戸,,,https://crexgroup.com/ja/travel/niche/japan-top-100-night-views/,,,夜景100選
+セリオン,秋田県秋田市,39.7526,140.0592,https://www.yakei-isan.jp/spot/detail.php?id=26|https://yakei.jp/japan/spot.php?i=selion,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+秋田竿燈まつり,秋田県秋田市,39.7183,140.1145,https://www.yakei-isan.jp/spot/detail.php?id=30,,,日本夜景遺産（歴史文化夜景遺産）
+花輪ばやし,秋田県鹿角市,40.1895,140.7839,https://www.yakei-isan.jp/spot/detail.php?id=33,,,日本夜景遺産（歴史文化夜景遺産） / 夜景100選
+西馬音内盆踊り,秋田県羽後町,39.1993,140.4030,https://www.yakei-isan.jp/spot/detail.php?id=34,,,日本夜景遺産（歴史文化夜景遺産）
+横手の雪まつり,秋田県横手市,39.3139,140.5648,https://www.yakei-isan.jp/spot/detail.php?id=41,,,日本夜景遺産（歴史文化夜景遺産）
+大森山公園,秋田県秋田市,39.6659,140.0739,https://yakei.jp/japan/spot.php?i=oomoriyama,,,yakei.jp掲載
+平和公園,秋田県秋田市,39.7389,140.1223,https://yakei.jp/japan/spot.php?i=heiwa,,,yakei.jp掲載
+一ツ森公園,秋田県秋田市,39.7028,140.1365,https://yakei.jp/japan/spot.php?i=hitotsumori,,,yakei.jp掲載
+寒風山,秋田県男鹿市,39.9336,139.8759,https://yakei.jp/japan/spot.php?i=kanpuzan,,,yakei.jp掲載 / 夜景100選
+五城目城,秋田県南秋田郡五城目町,39.9567,140.1258,https://yakei.jp/japan/spot.php?i=gojome,,,yakei.jp掲載
+横手公園,秋田県横手市,39.3205,140.5695,https://yakei.jp/japan/spot.php?i=yokote,,,yakei.jp掲載
+姫神公園,秋田県大仙市,39.4755,140.4487,https://yakei.jp/japan/spot.php?i=himegami,,,yakei.jp掲載
+長根山,秋田県大館市,40.2738,140.5905,https://yakei.jp/japan/spot.php?i=naganeyama,,,yakei.jp掲載
+西蔵王公園,山形県山形市,38.2031,140.3464,https://www.yakei-isan.jp/spot/detail.php?id=19|https://yakei.jp/japan/spot.php?i=nishizaou_tenbo,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+樹氷ライトアップ,山形県山形市,38.1703,140.3999,https://www.yakei-isan.jp/spot/detail.php?id=25,,,日本夜景遺産（ライトアップ夜景遺産）
+新庄まつり,山形県新庄市,38.7607,140.3033,https://www.yakei-isan.jp/spot/detail.php?id=37,,,日本夜景遺産（歴史文化夜景遺産）
+銀山温泉,山形県尾花沢市,38.5725,140.5229,https://www.yakei-isan.jp/spot/detail.php?id=40,,,日本夜景遺産（歴史文化夜景遺産）
+上杉雪灯篭まつり,山形県米沢市,37.9091,140.1027,https://www.yakei-isan.jp/spot/detail.php?id=248,,,日本夜景遺産（ライトアップ夜景遺産）
+舞鶴公園,山形県天童市,38.3555,140.3766,https://yakei.jp/japan/spot.php?i=maizuru,,,yakei.jp掲載
+若松観音,山形県天童市,38.3633,140.4193,https://yakei.jp/japan/spot.php?i=wakamatsu,,,yakei.jp掲載
+霞城セントラル 展望ロビー,山形県山形市,38.2500,140.3268,https://yakei.jp/japan/spot.php?i=kajo,,,yakei.jp掲載 / 夜景100選
+西蔵王公園,山形県山形市,38.1990,140.3491,https://yakei.jp/japan/spot.php?i=nishizaou,,,yakei.jp掲載
+市道三本木線 展望所,山形県山形市,38.2118,140.3467,https://yakei.jp/japan/spot.php?i=sanbongi,,,yakei.jp掲載
+悠創の丘,山形県山形市,38.2161,140.3465,https://yakei.jp/japan/spot.php?i=yusonooka,,,yakei.jp掲載
+ふれあい展望台,山形県山形市,38.2381,140.2169,https://yakei.jp/japan/spot.php?i=kenminnomori-near,,,yakei.jp掲載
+初恋の丘,山形県山形市,38.2693,140.2326,https://yakei.jp/japan/spot.php?i=hatsukoi,,,yakei.jp掲載
+みはらしの丘 展望台,山形県山形市,38.1885,140.2893,https://yakei.jp/japan/spot.php?i=zao_miharashi,,,yakei.jp掲載
+ミュージアムパーク 展望台,山形県山形市,38.1864,140.2903,https://yakei.jp/japan/spot.php?i=zao_museum,,,yakei.jp掲載
+山家城址散策路 見晴らし台,山形県山形市,38.2713,140.3632,https://yakei.jp/japan/spot.php?i=yanbe,,,yakei.jp掲載
+眺海の森,山形県酒田市,38.8588,139.9800,https://yakei.jp/japan/spot.php?i=choukainomori,,,yakei.jp掲載
+滝山公園,山形県山形市,,,https://crexgroup.com/ja/travel/niche/japan-top-100-night-views/,,,夜景100選
+信夫山公園,福島県福島市,37.7707,140.4628,https://www.yakei-isan.jp/spot/detail.php?id=21,,,日本夜景遺産（自然夜景遺産）
+なかやま雪月火,福島県南会津郡下郷町,37.2912,139.8110,https://www.yakei-isan.jp/spot/detail.php?id=23,,,日本夜景遺産（ライトアップ夜景遺産）
+松明あかし,福島県須賀川市,37.2886,140.3804,https://www.yakei-isan.jp/spot/detail.php?id=35,,,日本夜景遺産（歴史文化夜景遺産）
+二本松の提灯祭り,福島県二本松市,37.5939,140.4355,https://www.yakei-isan.jp/spot/detail.php?id=36,,,日本夜景遺産（歴史文化夜景遺産）
+国宝 白水阿弥陀堂の紅葉ライトアップ,福島県いわき市,37.0364,140.8318,https://www.yakei-isan.jp/spot/detail.php?id=249,,,日本夜景遺産（ライトアップ夜景遺産）
+いわき回転やぐら盆踊り大会,福島県いわき市,37.0357,140.8543,https://www.yakei-isan.jp/spot/detail.php?id=250,,,日本夜景遺産（歴史文化夜景遺産）
+史跡慧日寺跡ライトアップ「月待ちの灯り」,福島県耶麻郡磐梯町,37.5686,139.9870,https://www.yakei-isan.jp/spot/detail.php?id=295,,,日本夜景遺産（ライトアップ夜景遺産）
+磐梯吾妻スカイライン「不動沢橋」,福島県福島市,37.7501,140.2814,https://www.yakei-isan.jp/spot/detail.php?id=314|https://yakei.jp/japan/spot.php?i=bandaiazuma_fudosawa,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+会津若松城,福島県会津若松市,37.4878,139.9271,https://www.yakei-isan.jp/spot/detail.php?id=315,,,日本夜景遺産（ライトアップ夜景遺産）
+信夫山 烏ヶ崎展望台,福島県福島市,37.7706,140.4602,https://yakei.jp/japan/spot.php?i=shinobu_karasuzaki,,,yakei.jp掲載
+信夫山 第一展望台,福島県福島市,37.7691,140.4662,https://yakei.jp/japan/spot.php?i=shinobu1st,,,yakei.jp掲載
+信夫山 第二展望台,福島県福島市,37.7733,140.4756,https://yakei.jp/japan/spot.php?i=shinobu2nd,,,yakei.jp掲載
+信夫山 第三展望台,福島県福島市,37.7784,140.4737,https://yakei.jp/japan/spot.php?i=shinobu3rd,,,yakei.jp掲載
+コラッセふくしま,福島県福島市,37.7568,140.4582,https://yakei.jp/japan/spot.php?i=corasse,,,yakei.jp掲載
+弁天山公園,福島県福島市,37.7432,140.4731,https://yakei.jp/japan/spot.php?i=bentenyama,,,yakei.jp掲載
+南向台,福島県福島市,37.7250,140.4796,https://yakei.jp/japan/spot.php?i=nankoudai,,,yakei.jp掲載
+パーキングスペース 磐梯吾妻スカイライン,福島県福島市,37.7370,140.2685,https://yakei.jp/japan/spot.php?i=bandaiazuma_parking,,,yakei.jp掲載
+土湯バイパス 額取展望台,福島県福島市,37.6543,140.3218,https://yakei.jp/japan/spot.php?i=tsuchiyu,,,yakei.jp掲載
+県道３０号線,福島県福島市,37.6629,140.2852,https://yakei.jp/japan/spot.php?i=route30,,,yakei.jp掲載
+国見SA（上り）,福島県伊達郡国見町,37.9057,140.5773,https://yakei.jp/japan/spot.php?i=kunimi-sa,,,yakei.jp掲載
+松長団地,福島県会津若松市,37.5244,139.9583,https://yakei.jp/japan/spot.php?i=matsunaga,,,yakei.jp掲載
+郡山カルチャーパーク,福島県郡山市逢瀬町,,,https://crexgroup.com/ja/travel/niche/japan-top-100-night-views/,,,夜景100選
+筑波山,茨城県つくば市筑波,36.2251,140.0953,https://www.yakei-isan.jp/spot/detail.php?id=45|https://yakei.jp/japan/spot.php?i=tsukubayama,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+日立市かみね公園,茨城県日立市,36.6093,140.6552,https://www.yakei-isan.jp/spot/detail.php?id=235|https://yakei.jp/japan/spot.php?i=kamine,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+袋田の滝ライトアップ「大子来人〜ダイゴライト〜」,茨城県久慈郡大子町,36.7641,140.3976,https://www.yakei-isan.jp/spot/detail.php?id=251,,,日本夜景遺産（ライトアップ夜景遺産）
+国営ひたち海浜公園 コキアライトアップ,茨城県ひたちなか市,36.4039,140.5907,https://www.yakei-isan.jp/spot/detail.php?id=252,,,日本夜景遺産（ライトアップ夜景遺産）
+水郷潮来あやめ園ライトアップ,茨城県潮来市,35.9378,140.5452,https://www.yakei-isan.jp/spot/detail.php?id=275,,,日本夜景遺産（ライトアップ夜景遺産）
+茨城県庁 展望ロビー,茨城県水戸市,36.3417,140.4468,https://yakei.jp/japan/spot.php?i=ibaragi,,,yakei.jp掲載
+水戸芸術館シンボルタワー,茨城県水戸市,36.3799,140.4658,https://yakei.jp/japan/spot.php?i=art-tower,,,yakei.jp掲載
+偕楽園,茨城県水戸市,36.3736,140.4536,https://yakei.jp/japan/spot.php?i=kairakuen,,,yakei.jp掲載
+十王パノラマ公園,茨城県日立市,36.6696,140.6644,https://yakei.jp/japan/spot.php?i=panorama,,,yakei.jp掲載
+風神山,茨城県日立市,36.5248,140.6026,https://yakei.jp/japan/spot.php?i=fujinzan,,,yakei.jp掲載
+西山公園 展望デッキ,茨城県常陸太田市,36.5422,140.5144,https://yakei.jp/japan/spot.php?i=nishiyama_deck,,,yakei.jp掲載
+西山公園 展望台,茨城県常陸太田市,36.5413,140.5129,https://yakei.jp/japan/spot.php?i=nishiyama_tenbodai,,,yakei.jp掲載
+見晴公園,茨城県常陸太田市,36.5492,140.5461,https://yakei.jp/japan/spot.php?i=miharashi_ibaraki,,,yakei.jp掲載
+大洗マリンタワー,茨城県東茨城郡大洗町,36.3104,140.5708,https://yakei.jp/japan/spot.php?i=ooarai,,,yakei.jp掲載
+瀧神社 パノラマビューデッキ,茨城県高萩市,36.7165,140.7096,https://yakei.jp/japan/spot.php?i=takahagi,,,yakei.jp掲載
+朝日峠展望公園 表筑波スカイライン,茨城県土浦市,36.1733,140.1620,https://yakei.jp/japan/spot.php?i=asahitouge,,,yakei.jp掲載
+太平山,栃木県栃木市,36.3633,139.6900,https://www.yakei-isan.jp/spot/detail.php?id=42|https://yakei.jp/japan/spot.php?i=oohira_temple,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+織姫公園・足利織姫神社,栃木県足利市,36.3419,139.4436,https://www.yakei-isan.jp/spot/detail.php?id=44|https://yakei.jp/japan/spot.php?i=orihime,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+湯西川温泉 かまくら祭,栃木県日光市,36.9617,139.5838,https://www.yakei-isan.jp/spot/detail.php?id=48,,,日本夜景遺産（歴史文化夜景遺産）
+あしかがフラワーパーク,栃木県足利市迫間町607,36.3142,139.5178,https://www.yakei-isan.jp/spot/detail.php?id=50,,,日本夜景遺産（ライトアップ夜景遺産）
+あしかがフラワーパーク 藤のライトアップ,栃木県足利市,36.3142,139.5178,https://www.yakei-isan.jp/spot/detail.php?id=51,,,日本夜景遺産（ライトアップ夜景遺産）
+足利学校 ライトアップ,栃木県足利市,36.3359,139.4509,https://www.yakei-isan.jp/spot/detail.php?id=276,,,日本夜景遺産（ライトアップ夜景遺産）
+栃木県庁15階展望ロビー,栃木県宇都宮市,36.5658,139.8837,https://www.yakei-isan.jp/spot/detail.php?id=277|https://yakei.jp/japan/spot.php?i=tochigi,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載 / 夜景100選
+若山農場,栃木県宇都宮市,36.6166,139.8472,https://www.yakei-isan.jp/spot/detail.php?id=278,,,日本夜景遺産（ライトアップ夜景遺産）
+宇都宮市役所 東展望室,栃木県宇都宮市,36.5552,139.8825,https://yakei.jp/japan/spot.php?i=utsunomiya,,,yakei.jp掲載
+宇都宮城址公園,栃木県宇都宮市,36.5547,139.8850,https://yakei.jp/japan/spot.php?i=utsunomiya_jyo,,,yakei.jp掲載
+八幡山公園 アドベンチャーブリッジ,栃木県宇都宮市,36.5709,139.8870,https://yakei.jp/japan/spot.php?i=hachiman_adventure,,,yakei.jp掲載
+羽黒山,栃木県宇都宮市,36.7070,139.8813,https://yakei.jp/japan/spot.php?i=haguroyama,,,yakei.jp掲載
+那須高原展望台,栃木県那須郡那須町,37.1050,139.9955,https://yakei.jp/japan/spot.php?i=nasu,,,yakei.jp掲載
+長峰公園,栃木県矢板市,36.8122,139.9391,https://yakei.jp/japan/spot.php?i=nagamine,,,yakei.jp掲載
+霧降高原道路 六方沢展望台,栃木県日光市,36.8141,139.5908,https://yakei.jp/japan/spot.php?i=kirihuri,,,yakei.jp掲載
+富士山公園,栃木県鹿沼市,36.5594,139.7383,https://yakei.jp/japan/spot.php?i=fujiyama,,,yakei.jp掲載
+太平山 謙信平展望台,栃木県栃木市,36.3601,139.6963,https://yakei.jp/japan/spot.php?i=kenshindaira,,,yakei.jp掲載
+太平山 あづま家,栃木県栃木市,36.3607,139.6945,https://yakei.jp/japan/spot.php?i=ohirasan_azuma,,,yakei.jp掲載
+大岩山 天空西公園（天空テラス）,栃木県足利市,36.3697,139.4375,https://yakei.jp/japan/spot.php?i=ooiwayama,,,yakei.jp掲載
+群馬県庁 展望ホール,群馬県前橋市,36.3912,139.0608,https://yakei.jp/japan/spot.php?i=gunma,,,yakei.jp掲載
+群馬大橋,群馬県前橋市,36.3873,139.0560,https://yakei.jp/japan/spot.php?i=gunma-bridge,,,yakei.jp掲載
+高崎市役所 展望ロビー,群馬県高崎市,36.3221,139.0035,https://yakei.jp/japan/spot.php?i=takasaki-city,,,yakei.jp掲載
+榛名山,群馬県高崎市,36.4755,138.8777,https://yakei.jp/japan/spot.php?i=harunasan,,,yakei.jp掲載 / 夜景100選
+観音山 みはらし台,群馬県高崎市,36.3093,138.9895,https://yakei.jp/japan/spot.php?i=kannon_miharashi,,,yakei.jp掲載
+高崎観音,群馬県高崎市,36.3114,138.9859,https://yakei.jp/japan/spot.php?i=takasaki,,,yakei.jp掲載
+少林山 展望デッキ,群馬県高崎市,36.3288,138.9574,https://yakei.jp/japan/spot.php?i=syorinnzan,,,yakei.jp掲載
+鼻高展望花の丘,群馬県高崎市,36.3206,138.9502,https://yakei.jp/japan/spot.php?i=hanadaka,,,yakei.jp掲載
+観音山聖地霊園入口,群馬県高崎市,36.3253,138.9614,https://yakei.jp/japan/spot.php?i=reien,,,yakei.jp掲載
+ホテルニュー熱海近く,群馬県高崎市,36.3191,138.9583,https://yakei.jp/japan/spot.php?i=new_atami,,,yakei.jp掲載
+天神山麓,群馬県高崎市,36.3531,138.9154,https://yakei.jp/japan/spot.php?i=tenjin,,,yakei.jp掲載
+箕郷梅林うめ公園,群馬県高崎市,36.4007,138.9301,https://yakei.jp/japan/spot.php?i=misato_bairin,,,yakei.jp掲載
+富士見峠,群馬県北群馬郡榛東村,36.4564,138.9358,https://yakei.jp/japan/spot.php?i=fujimi,,,yakei.jp掲載
+秩父夜祭,埼玉県秩父市番場町1-1,35.9919,139.0807,https://www.yakei-isan.jp/spot/detail.php?id=76,,,日本夜景遺産（歴史文化夜景遺産）
+行田花手水ライトアップ「希望の光」,埼玉県行田市,36.1379,139.4533,https://www.yakei-isan.jp/spot/detail.php?id=293,,,日本夜景遺産（ライトアップ夜景遺産）
+大宮ソニックシティ スカイパーク,埼玉県さいたま市大宮区,35.9052,139.6198,https://yakei.jp/japan/spot.php?i=sonic,,,yakei.jp掲載
+草加市役所 展望テラス,埼玉県草加市,35.8255,139.8050,https://yakei.jp/japan/spot.php?i=soka,,,yakei.jp掲載
+イオンレイクタウン,埼玉県越谷市,35.8828,139.8276,https://yakei.jp/japan/spot.php?i=laketown,,,yakei.jp掲載
+永田公園,埼玉県吉川市,35.8992,139.8522,https://yakei.jp/japan/spot.php?i=nagata,,,yakei.jp掲載
+古代蓮の里 展望室,埼玉県行田市,36.1311,139.5007,https://yakei.jp/japan/spot.php?i=hasunosato,,,yakei.jp掲載
+島の上公園,埼玉県朝霞市,35.8018,139.5791,https://yakei.jp/japan/spot.php?i=shimanoue,,,yakei.jp掲載
+比良の丘,埼玉県所沢市,35.7866,139.3913,https://yakei.jp/japan/spot.php?i=hiranooka,,,yakei.jp掲載
+城山神社,埼玉県所沢市,35.8002,139.5321,https://yakei.jp/japan/spot.php?i=shiroyama_tokorozawa,,,yakei.jp掲載
+稲荷山公園,埼玉県狭山市,35.8512,139.4005,https://yakei.jp/japan/spot.php?i=inariyama,,,yakei.jp掲載
+白銀平展望台,埼玉県日高市,35.9086,139.3144,https://yakei.jp/japan/spot.php?i=shiroganedaira,,,yakei.jp掲載
+あさひ山展望公園,埼玉県飯能市,35.8475,139.3015,https://yakei.jp/japan/spot.php?i=asahiyama_park,,,yakei.jp掲載
+美杉台公園,埼玉県飯能市,35.8473,139.3101,https://yakei.jp/japan/spot.php?i=misugidai,,,yakei.jp掲載
+秩父ミューズパーク展望台,埼玉県秩父市,36.0005,139.0621,https://yakei.jp/japan/spot.php?i=muzu,,,yakei.jp掲載
+美の山公園,埼玉県秩父郡皆野町,,,https://crexgroup.com/ja/travel/niche/japan-top-100-night-views/,,,夜景100選
+太田山公園展望台,千葉県木更津市,35.3796,139.9363,https://www.yakei-isan.jp/spot/detail.php?id=57,,,日本夜景遺産（自然夜景遺産）
+飯岡刑部岬,千葉県旭市,35.6934,140.7371,https://www.yakei-isan.jp/spot/detail.php?id=58,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+海ほたるパーキングエリア,千葉県木更津市,35.4642,139.8731,https://www.yakei-isan.jp/spot/detail.php?id=59,,,日本夜景遺産（自然夜景遺産）
+アイ・リンクタウン展望施設,千葉県市川市市川南1-10-1,35.7292,139.9042,https://www.yakei-isan.jp/spot/detail.php?id=69|https://yakei.jp/japan/spot.php?i=ilink,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+千葉ポートタワー,千葉県千葉市,35.6000,140.0899,https://www.yakei-isan.jp/spot/detail.php?id=70|https://yakei.jp/japan/spot.php?i=chiba,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載 / 夜景100選
+東京ドイツ村・ウインターイルミネーション,千葉県袖ケ浦市永吉419,35.4048,140.0543,https://www.yakei-isan.jp/spot/detail.php?id=85,,,日本夜景遺産（ライトアップ夜景遺産）
+高洲海浜公園,千葉県浦安市,35.6320,139.9219,https://yakei.jp/japan/spot.php?i=takasu,,,yakei.jp掲載
+宮崎そよかぜ公園,千葉県千葉市中央区,35.5853,140.1463,https://yakei.jp/japan/spot.php?i=soyokaze,,,yakei.jp掲載
+イオンモール幕張新都心 スカイパーク,千葉県千葉市美浜区,35.6568,140.0277,https://yakei.jp/japan/spot.php?i=aeon_makuhari,,,yakei.jp掲載
+おゆみ野南公園,千葉県千葉市緑区,35.5461,140.1692,https://yakei.jp/japan/spot.php?i=oyumino,,,yakei.jp掲載
+有吉貝塚公園,千葉県千葉市緑区,35.5579,140.1723,https://yakei.jp/japan/spot.php?i=ariyoshi,,,yakei.jp掲載
+里見公園,千葉県市川市,35.7471,139.8986,https://yakei.jp/japan/spot.php?i=satomi,,,yakei.jp掲載
+ちはら台公園,千葉県市原市,35.5305,140.1732,https://yakei.jp/japan/spot.php?i=chiharadai,,,yakei.jp掲載
+養老川臨海公園,千葉県市原市,35.5422,140.0651,https://yakei.jp/japan/spot.php?i=yourou-rinkai,,,yakei.jp掲載
+丸善石油化学,千葉県市原市,35.5387,140.0654,https://yakei.jp/japan/spot.php?i=maruzen,,,yakei.jp掲載
+矢切富士見公園,千葉県松戸市,35.7667,139.8962,https://yakei.jp/japan/spot.php?i=yagiri,,,yakei.jp掲載
+さくらの山,千葉県成田市,35.7761,140.3634,https://yakei.jp/japan/spot.php?i=sakura_narita,,,yakei.jp掲載
+大塚屋旅館前,千葉県君津市,35.2547,139.9589,https://yakei.jp/japan/spot.php?i=ootsukaya,,,yakei.jp掲載
+お台場海浜公園,東京都港区,35.6300,139.7735,https://www.yakei-isan.jp/spot/detail.php?id=52,,,日本夜景遺産（自然夜景遺産）
+東京タワー展望台,東京都港区,35.6586,139.7432,https://www.yakei-isan.jp/spot/detail.php?id=60,,,日本夜景遺産（施設型夜景遺産） / 夜景100選
+テレコムセンター展望台,東京都江東区,35.6170,139.7769,https://www.yakei-isan.jp/spot/detail.php?id=61,,,日本夜景遺産（施設型夜景遺産）
+六本木ヒルズ展望台「東京シティビュー」,東京都港区,35.6603,139.7269,https://www.yakei-isan.jp/spot/detail.php?id=62|https://yakei.jp/japan/spot.php?i=hills,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載 / 夜景100選
+サンシャイン60展望台,東京都豊島区,35.7294,139.7159,https://www.yakei-isan.jp/spot/detail.php?id=63,,,日本夜景遺産（施設型夜景遺産）
+タワーホール船堀,東京都江戸川区,35.6843,139.8616,https://www.yakei-isan.jp/spot/detail.php?id=71,,,日本夜景遺産（施設型夜景遺産）
+東京スカイツリー,東京都墨田区,35.7100,139.8062,https://www.yakei-isan.jp/spot/detail.php?id=73,,,日本夜景遺産（施設型夜景遺産）
+スカイキャロット展望ロビー,東京都世田谷区,35.6437,139.6669,https://www.yakei-isan.jp/spot/detail.php?id=74,,,日本夜景遺産（施設型夜景遺産）
+屋上庭園「KITTEガーデン」,東京都千代田区,35.6797,139.7625,https://www.yakei-isan.jp/spot/detail.php?id=75,,,日本夜景遺産（施設型夜景遺産）
+レインボーブリッジ,東京都港区,35.6359,139.7571,https://www.yakei-isan.jp/spot/detail.php?id=77,,,日本夜景遺産（ライトアップ夜景遺産）
+東京駅,東京都千代田区,35.6811,139.7615,https://www.yakei-isan.jp/spot/detail.php?id=78,,,日本夜景遺産（ライトアップ夜景遺産）
+国会議事堂,東京都千代田区,35.6759,139.7417,https://www.yakei-isan.jp/spot/detail.php?id=79,,,日本夜景遺産（ライトアップ夜景遺産）
+浅草寺,東京都台東区,35.7147,139.7940,https://www.yakei-isan.jp/spot/detail.php?id=87,,,日本夜景遺産（ライトアップ夜景遺産）
+丸の内イルミネーション,東京都千代田区,35.6794,139.7598,https://www.yakei-isan.jp/spot/detail.php?id=90,,,日本夜景遺産（ライトアップ夜景遺産）
+多摩モノレール,東京都立川市,35.6999,139.3934,https://www.yakei-isan.jp/spot/detail.php?id=279,,,日本夜景遺産（施設型夜景遺産）
+ホテル椿山荘東京 庭園ライトアップ,東京都文京区,35.7130,139.7229,https://www.yakei-isan.jp/spot/detail.php?id=284,,,日本夜景遺産（ライトアップ夜景遺産）
+東急プラザ銀座屋上,東京都中央区,35.6722,139.7598,https://www.yakei-isan.jp/spot/detail.php?id=285,,,日本夜景遺産（施設型夜景遺産）
+渋谷スクランブルスクエア「SHIBUYA SKY」,東京都渋谷区,35.6584,139.6996,https://www.yakei-isan.jp/spot/detail.php?id=288,,,日本夜景遺産（施設型夜景遺産） / 夜景100選
+丸の内ハウス,東京都千代田区,35.6826,139.7618,https://www.yakei-isan.jp/spot/detail.php?id=303|https://yakei.jp/japan/spot.php?i=shinmarubuild,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+国営昭和記念公園 秋の夜散歩,東京都立川市,35.7118,139.3911,https://www.yakei-isan.jp/spot/detail.php?id=316,,,日本夜景遺産（ライトアップ夜景遺産）
+東京タワー トップデッキ,東京都港区,35.6585,139.7456,https://yakei.jp/japan/spot.php?i=tokyotower2nd,,,yakei.jp掲載
+東京タワー メインデッキ,東京都港区,35.6586,139.7456,https://yakei.jp/japan/spot.php?i=tokyotower1st,,,yakei.jp掲載
+芝公園,東京都港区,35.6555,139.7497,https://yakei.jp/japan/spot.php?i=tokyo-shiba-park,,,yakei.jp掲載
+プリンス芝公園,東京都港区,35.6563,139.7485,https://yakei.jp/japan/spot.php?i=shiba-park,,,yakei.jp掲載
+麻布台ヒルズ スカイロビー,東京都港区,35.6611,139.7406,https://yakei.jp/japan/spot.php?i=mori-jp,,,yakei.jp掲載
+麻布台ヒルズ ガーデンプラザ,東京都港区,35.6623,139.7440,https://yakei.jp/japan/spot.php?i=azabu-garden,,,yakei.jp掲載
+虎ノ門ヒルズ ステーションタワー,東京都港区,35.6678,139.7471,https://yakei.jp/japan/spot.php?i=toranomonhills_stationtower,,,yakei.jp掲載
+虎ノ門ヒルズ,東京都港区,35.6668,139.7497,https://yakei.jp/japan/spot.php?i=toranomon_hills,,,yakei.jp掲載
+日枝神社,東京都千代田区,35.6741,139.7398,https://yakei.jp/japan/spot.php?i=hie,,,yakei.jp掲載
+山王パークタワー,東京都港区,35.6734,139.7407,https://yakei.jp/japan/spot.php?i=parktower,,,yakei.jp掲載
+六本木ヒルズ スカイデッキ,東京都港区,35.6608,139.7293,https://yakei.jp/japan/spot.php?i=hills-deck,,,yakei.jp掲載
+羽田イノベーションシティ 足湯スカイデッキ,東京都大田区,35.5477,139.7568,https://yakei.jp/japan/spot.php?i=ashiyu-skydeck,,,yakei.jp掲載
+ゆうひの丘,東京都多摩市,35.6419,139.4609,https://yakei.jp/japan/spot.php?i=yuuhinooka,,,yakei.jp掲載
+東京都庁 展望室,東京都新宿区西新宿2-8-1,,,https://crexgroup.com/ja/travel/niche/japan-top-100-night-views/,,,夜景100選
+みなとみらい21地区,神奈川県横浜市,35.4594,139.6276,https://www.yakei-isan.jp/spot/detail.php?id=53,,,日本夜景遺産（自然夜景遺産）
+港の見える丘公園,神奈川県横浜市,35.4403,139.6523,https://www.yakei-isan.jp/spot/detail.php?id=54,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+山下公園,神奈川県横浜市,35.4458,139.6474,https://www.yakei-isan.jp/spot/detail.php?id=55,,,日本夜景遺産（自然夜景遺産）
+湘南平,神奈川県平塚市,35.3206,139.3095,https://www.yakei-isan.jp/spot/detail.php?id=56|https://yakei.jp/japan/spot.php?i=syonan,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+横浜ランドマークタワー「スカイガーデン」,神奈川県横浜市,35.4546,139.6292,https://www.yakei-isan.jp/spot/detail.php?id=65|https://yakei.jp/japan/spot.php?i=landmark,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載 / 夜景100選
+横浜港大さん橋国際客船ターミナル,神奈川県横浜市,35.4511,139.6451,https://www.yakei-isan.jp/spot/detail.php?id=66,,,日本夜景遺産（施設型夜景遺産）
+江ノ島展望灯台（江の島シーキャンドル）,神奈川県藤沢市,35.2997,139.4762,https://www.yakei-isan.jp/spot/detail.php?id=68,,,日本夜景遺産（施設型夜景遺産）
+川崎マリエン,神奈川県川崎市,35.4964,139.7594,https://www.yakei-isan.jp/spot/detail.php?id=72,,,日本夜景遺産（施設型夜景遺産）
+横浜赤レンガパーク,神奈川県横浜市,35.4524,139.6414,https://www.yakei-isan.jp/spot/detail.php?id=80,,,日本夜景遺産（ライトアップ夜景遺産）
+神奈川県庁本庁舎「キング」,神奈川県横浜市,35.4477,139.6405,https://www.yakei-isan.jp/spot/detail.php?id=81,,,日本夜景遺産（ライトアップ夜景遺産）
+横浜税関「クイーン」,神奈川県横浜市,35.4485,139.6402,https://www.yakei-isan.jp/spot/detail.php?id=82,,,日本夜景遺産（ライトアップ夜景遺産）
+横浜市開港記念会館「ジャック」,神奈川県横浜市,35.4474,139.6390,https://www.yakei-isan.jp/spot/detail.php?id=83,,,日本夜景遺産（ライトアップ夜景遺産）
+横浜ベイブリッジ,神奈川県横浜市,35.4576,139.6505,https://www.yakei-isan.jp/spot/detail.php?id=84,,,日本夜景遺産（ライトアップ夜景遺産）
+江の島 湘南の宝石,神奈川県藤沢市,35.3011,139.4782,https://www.yakei-isan.jp/spot/detail.php?id=88,,,日本夜景遺産（ライトアップ夜景遺産）
+さがみ湖イルミリオン,神奈川県相模原市,35.6049,139.1988,https://www.yakei-isan.jp/spot/detail.php?id=89,,,日本夜景遺産（ライトアップ夜景遺産）
+江ノ島灯籠,神奈川県藤沢市,35.2997,139.4764,https://www.yakei-isan.jp/spot/detail.php?id=91,,,日本夜景遺産（ライトアップ夜景遺産）
+工場夜景ジャングルクルーズ,神奈川県横浜市,35.4520,139.6425,https://www.yakei-isan.jp/spot/detail.php?id=92,,,日本夜景遺産（ライトアップ夜景遺産）
+汽車道,神奈川県横浜市,35.4529,139.6320,https://www.yakei-isan.jp/spot/detail.php?id=304,,,日本夜景遺産（自然夜景遺産）
+横浜マリンタワー,神奈川県横浜市,35.4438,139.6507,https://www.yakei-isan.jp/spot/detail.php?id=305,,,日本夜景遺産（施設型夜景遺産）
+横浜関帝廟,神奈川県横浜市,35.4423,139.6427,https://www.yakei-isan.jp/spot/detail.php?id=317,,,日本夜景遺産（ライトアップ夜景遺産）
+横浜ランドマークタワー3階,神奈川県横浜市西区,35.4547,139.6317,https://yakei.jp/japan/spot.php?i=landmark3rd,,,yakei.jp掲載
+OMO5横浜馬車道 OMOベース,神奈川県横浜市中区,35.4511,139.6358,https://yakei.jp/japan/spot.php?i=oakwood-suites,,,yakei.jp掲載
+横浜市役所 市民ラウンジ,神奈川県横浜市中区,35.4510,139.6338,https://yakei.jp/japan/spot.php?i=yokohama-city-hall,,,yakei.jp掲載
+みなとみらい東急スクエア２,神奈川県横浜市西区,35.4559,139.6340,https://yakei.jp/japan/spot.php?i=at1st,,,yakei.jp掲載
+みなとみらい東急スクエア３,神奈川県横浜市西区,35.4567,139.6349,https://yakei.jp/japan/spot.php?i=at2nd,,,yakei.jp掲載
+臨港パーク,神奈川県横浜市西区,35.4621,139.6381,https://yakei.jp/japan/spot.php?i=rinko-park,,,yakei.jp掲載
+ぷかり桟橋,神奈川県横浜市西区,35.4583,139.6374,https://yakei.jp/japan/spot.php?i=pukari,,,yakei.jp掲載
+女神橋,神奈川県横浜市西区,35.4571,139.6382,https://yakei.jp/japan/spot.php?i=megami-yokohama,,,yakei.jp掲載
+日本丸メモリアルパーク,神奈川県横浜市西区,35.4533,139.6324,https://yakei.jp/japan/spot.php?i=memorial-park,,,yakei.jp掲載
+ピア日本丸,神奈川県横浜市西区,35.4527,139.6329,https://yakei.jp/japan/spot.php?i=pier-nihonmaru,,,yakei.jp掲載
+MARK IS みなとみらい みんなの庭,神奈川県横浜市西区,35.4577,139.6317,https://yakei.jp/japan/spot.php?i=markis,,,yakei.jp掲載
+住協パークコットンハーバー第1,神奈川県横浜市神奈川区,35.4688,139.6381,https://yakei.jp/japan/spot.php?i=jyukyo,,,yakei.jp掲載
+弥彦山スカイライン,新潟県弥彦村,37.7141,138.7938,https://www.yakei-isan.jp/spot/detail.php?id=97,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+Befcoばかうけ展望室,新潟県新潟市中央区万代島5-1,37.9251,139.0554,https://www.yakei-isan.jp/spot/detail.php?id=103|https://yakei.jp/japan/spot.php?i=toki,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+新潟日報メディアシップ そらの広場,新潟県新潟市,37.9186,139.0528,https://www.yakei-isan.jp/spot/detail.php?id=105,,,日本夜景遺産（施設型夜景遺産）
+長岡まつり大花火大会,新潟県長岡市,37.4480,138.8318,https://www.yakei-isan.jp/spot/detail.php?id=106,,,日本夜景遺産（歴史文化夜景遺産）
+高田公園の夜桜,新潟県上越市,37.1089,138.2532,https://www.yakei-isan.jp/spot/detail.php?id=108,,,日本夜景遺産（ライトアップ夜景遺産）
+弥彦公園 紅葉ライトアップ,新潟県西蒲原郡弥彦村,,,https://www.yakei-isan.jp/spot/detail.php?id=280,,,日本夜景遺産（ライトアップ夜景遺産）
+大崎山公園,新潟県三条市,37.6165,138.9995,https://www.yakei-isan.jp/spot/detail.php?id=291,,,日本夜景遺産（自然夜景遺産）
+朱鷺メッセ エスプラナード,新潟県新潟市中央区,37.9251,139.0590,https://yakei.jp/japan/spot.php?i=toki_espla,,,yakei.jp掲載
+メディアシップ 展望フロア,新潟県新潟市中央区,37.9184,139.0562,https://yakei.jp/japan/spot.php?i=mediaship,,,yakei.jp掲載
+NEXT21 展望ラウンジ,新潟県新潟市中央区,37.9226,139.0434,https://yakei.jp/japan/spot.php?i=next21,,,yakei.jp掲載
+日和山展望台,新潟県新潟市中央区,37.9337,139.0434,https://yakei.jp/japan/spot.php?i=hiyoriyama_niigata,,,yakei.jp掲載
+関分記念公園,新潟県新潟市中央区,37.9105,139.0051,https://yakei.jp/japan/spot.php?i=sekiwake,,,yakei.jp掲載
+入船みなとタワー,新潟県新潟市中央区,37.9434,139.0608,https://yakei.jp/japan/spot.php?i=irifune-minato,,,yakei.jp掲載
+山の下みなとタワー,新潟県新潟市東区,37.9447,139.0709,https://yakei.jp/japan/spot.php?i=yamanoshita-minato,,,yakei.jp掲載
+通船川 旭カーボン,新潟県新潟市東区,37.9335,139.0860,https://yakei.jp/japan/spot.php?i=asahi-carbon,,,yakei.jp掲載
+通船川 連絡橋,新潟県新潟市東区,37.9336,139.0885,https://yakei.jp/japan/spot.php?i=renraku-bridge,,,yakei.jp掲載
+大山台公園,新潟県新潟市東区,37.9360,139.0780,https://yakei.jp/japan/spot.php?i=ooyamadai,,,yakei.jp掲載
+弥彦山 山頂公園,新潟県西蒲原郡弥彦村,37.7095,138.8099,https://yakei.jp/japan/spot.php?i=yahikotop,,,yakei.jp掲載
+八方台,新潟県長岡市,37.4242,138.9289,https://yakei.jp/japan/spot.php?i=happoudai,,,yakei.jp掲載
+二上山万葉ライン,富山県高岡市,36.7922,137.0191,https://www.yakei-isan.jp/spot/detail.php?id=93,,,日本夜景遺産（自然夜景遺産）
+呉羽山,富山県富山市,36.7092,137.1846,https://www.yakei-isan.jp/spot/detail.php?id=94|https://yakei.jp/japan/spot.php?i=kureha,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+クロスランドタワー,富山県小矢部市,36.6579,136.8765,https://www.yakei-isan.jp/spot/detail.php?id=102,,,日本夜景遺産（施設型夜景遺産）
+うおづキャンドルロード,富山県魚津市,36.8179,137.3991,https://www.yakei-isan.jp/spot/detail.php?id=281,,,日本夜景遺産（ライトアップ夜景遺産）
+富山市役所 展望塔,富山県富山市,36.6956,137.2141,https://yakei.jp/japan/spot.php?i=toyama_city,,,yakei.jp掲載
+環水公園（カナルパーク）,富山県富山市,36.7094,137.2124,https://yakei.jp/japan/spot.php?i=canalpark,,,yakei.jp掲載
+富山県美術館 オノマトペの屋上,富山県富山市,36.7108,137.2103,https://yakei.jp/japan/spot.php?i=toyama_muse,,,yakei.jp掲載
+アーバンプレイス,富山県富山市,36.7035,137.2138,https://yakei.jp/japan/spot.php?i=arbanplace,,,yakei.jp掲載
+呉羽山公園 桜の広場展望台,富山県富山市,36.7107,137.1878,https://yakei.jp/japan/spot.php?i=kureha-sakura,,,yakei.jp掲載
+城山公園 しらとり広場,富山県富山市,36.6983,137.1665,https://yakei.jp/japan/spot.php?i=shiroyama_shiratori,,,yakei.jp掲載
+婦中ふるさと創生館,富山県富山市,36.6592,137.1171,https://yakei.jp/japan/spot.php?i=fuchufurusato,,,yakei.jp掲載
+八尾中核工業団地展望台,富山県富山市,36.5950,137.1133,https://yakei.jp/japan/spot.php?i=chukaku,,,yakei.jp掲載
+城ヶ山公園,富山県富山市,36.5741,137.1330,https://yakei.jp/japan/spot.php?i=jogayama,,,yakei.jp掲載
+牛岳パノラマ展望台,富山県富山市,36.5593,137.0544,https://yakei.jp/japan/spot.php?i=ushidake,,,yakei.jp掲載
+風の城,富山県富山市,36.5549,137.2285,https://yakei.jp/japan/spot.php?i=kazenoshiro,,,yakei.jp掲載
+朝日山公園 展望台,富山県氷見市,36.8545,136.9827,https://yakei.jp/japan/spot.php?i=asahiyama-observatory,,,yakei.jp掲載
+卯辰山公園・望湖台,石川県金沢市,36.5709,136.6758,https://www.yakei-isan.jp/spot/detail.php?id=95|https://yakei.jp/japan/spot.php?i=udatsu,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+輪島・白米千枚田「あぜのきらめき」,石川県輪島市,37.4254,136.9955,https://www.yakei-isan.jp/spot/detail.php?id=110,,,日本夜景遺産（ライトアップ夜景遺産）
+卯辰山 見晴らし台,石川県金沢市,36.5678,136.6765,https://yakei.jp/japan/spot.php?i=udatsu_miharashi,,,yakei.jp掲載
+卯辰山 眺望の丘,石川県金沢市,36.5714,136.6736,https://yakei.jp/japan/spot.php?i=chobo-hills,,,yakei.jp掲載
+石川県庁 展望ロビー,石川県金沢市,36.5946,136.6258,https://yakei.jp/japan/spot.php?i=ishikawa,,,yakei.jp掲載
+新桜坂緑地,石川県金沢市,36.5530,136.6544,https://yakei.jp/japan/spot.php?i=shinsakurazaka,,,yakei.jp掲載
+桜坂,石川県金沢市,36.5525,136.6554,https://yakei.jp/japan/spot.php?i=sakura-zaka,,,yakei.jp掲載
+銀河の里キゴ山駐車場,石川県金沢市,36.5182,136.7435,https://yakei.jp/japan/spot.php?i=ginga,,,yakei.jp掲載
+野田山,石川県金沢市,36.5283,136.6599,https://yakei.jp/japan/spot.php?i=nodayama,,,yakei.jp掲載
+インター展望台,石川県金沢市,36.6037,136.7027,https://yakei.jp/japan/spot.php?i=inter,,,yakei.jp掲載
+高尾城趾 見晴らし台,石川県金沢市,36.5146,136.6363,https://yakei.jp/japan/spot.php?i=takaojoshi,,,yakei.jp掲載
+四十万みはらし台,石川県金沢市,36.5058,136.6265,https://yakei.jp/japan/spot.php?i=shijima,,,yakei.jp掲載
+大乗寺丘陵公園,石川県金沢市,36.5306,136.6580,https://yakei.jp/japan/spot.php?i=daijyoji,,,yakei.jp掲載
+村国山,福井県越前市,35.8986,136.1703,https://www.yakei-isan.jp/spot/detail.php?id=98,,,日本夜景遺産（自然夜景遺産）
+永平寺大燈籠ながし,福井県永平寺町,36.0557,136.3532,https://www.yakei-isan.jp/spot/detail.php?id=107,,,日本夜景遺産（歴史文化夜景遺産）
+AOSSA（アオッサ）,福井県福井市,36.0606,136.2235,https://yakei.jp/japan/spot.php?i=aossa,,,yakei.jp掲載
+八幡山展望台,福井県福井市,36.0438,136.2060,https://yakei.jp/japan/spot.php?i=yawatayama,,,yakei.jp掲載
+足羽山,福井県福井市,36.0555,136.2078,https://yakei.jp/japan/spot.php?i=asuwayama,,,yakei.jp掲載
+足羽山 愛宕坂,福井県福井市,36.0589,136.2107,https://yakei.jp/japan/spot.php?i=atagozaka,,,yakei.jp掲載
+足羽山 藤島神社,福井県福井市,36.0566,136.2115,https://yakei.jp/japan/spot.php?i=fujishima,,,yakei.jp掲載
+グリーンハイツ5号公園,福井県福井市,36.0392,136.1681,https://yakei.jp/japan/spot.php?i=green-heights,,,yakei.jp掲載
+深谷霊園,福井県福井市,36.0909,136.1773,https://yakei.jp/japan/spot.php?i=fukaya,,,yakei.jp掲載
+東山公園,福井県福井市,36.0536,136.2824,https://yakei.jp/japan/spot.php?i=higashiyama,,,yakei.jp掲載
+槇山城趾,福井県福井市,36.0116,136.2766,https://yakei.jp/japan/spot.php?i=makiyama,,,yakei.jp掲載
+国見岳,福井県福井市,36.0815,136.0851,https://yakei.jp/japan/spot.php?i=kunimidake,,,yakei.jp掲載
+二枚田幹線林道,福井県福井市,36.1097,136.0702,https://yakei.jp/japan/spot.php?i=nimaida,,,yakei.jp掲載
+六呂瀬山古墳（竹田山）,福井県坂井市,36.1202,136.3163,https://yakei.jp/japan/spot.php?i=rokurose,,,yakei.jp掲載
+笛吹川フルーツ公園,山梨県山梨市,35.7024,138.6627,https://www.yakei-isan.jp/spot/detail.php?id=43|https://yakei.jp/japan/spot.php?i=fruit,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+幸せの丘 ありあんす,山梨県甲府市,35.5951,138.5868,https://www.yakei-isan.jp/spot/detail.php?id=46|https://yakei.jp/japan/spot.php?i=alliance,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+みはらしの丘 みたまの湯 のっぷいの館,山梨県西八代郡市川三郷町,35.5655,138.5304,https://www.yakei-isan.jp/spot/detail.php?id=236,,,日本夜景遺産（施設型夜景遺産）
+牛奥みはらしの丘,山梨県甲州市,35.6945,138.7477,https://www.yakei-isan.jp/spot/detail.php?id=253,,,日本夜景遺産（自然夜景遺産）
+新倉山浅間公園,山梨県富士吉田市,35.5014,138.7992,https://www.yakei-isan.jp/spot/detail.php?id=254|https://yakei.jp/japan/spot.php?i=fujisengen,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+フルーツライン,山梨県山梨市,35.6960,138.6625,https://yakei.jp/japan/spot.php?i=fruitline,,,yakei.jp掲載
+ほったらかし温泉,山梨県山梨市,35.7063,138.6523,https://yakei.jp/japan/spot.php?i=hottarakashi,,,yakei.jp掲載
+名前のない展望台,山梨県山梨市,35.6970,138.6686,https://yakei.jp/japan/spot.php?i=namaenonai,,,yakei.jp掲載
+差出磯大嶽山神社,山梨県山梨市,35.6969,138.6844,https://yakei.jp/japan/spot.php?i=sashidenoiso,,,yakei.jp掲載
+永昌院前,山梨県山梨市,35.6978,138.6517,https://yakei.jp/japan/spot.php?i=eishouin,,,yakei.jp掲載
+乙ヶ妻のシダレザクラ,山梨県山梨市,35.7619,138.7097,https://yakei.jp/japan/spot.php?i=okkazuma,,,yakei.jp掲載
+八代ふるさと公園,山梨県笛吹市,35.6013,138.6443,https://yakei.jp/japan/spot.php?i=furusato,,,yakei.jp掲載
+リニアの見える丘,山梨県笛吹市,35.6027,138.6472,https://yakei.jp/japan/spot.php?i=linear-hill,,,yakei.jp掲載
+花見台,山梨県笛吹市,35.6229,138.7126,https://yakei.jp/japan/spot.php?i=hanamidai,,,yakei.jp掲載
+一宮町土塚,山梨県笛吹市,35.6253,138.7080,https://yakei.jp/japan/spot.php?i=momonosato,,,yakei.jp掲載
+釈迦堂PA,山梨県笛吹市,35.6445,138.7149,https://yakei.jp/japan/spot.php?i=syakadou-pa,,,yakei.jp掲載
+立石公園,長野県諏訪市,36.0530,138.1174,https://www.yakei-isan.jp/spot/detail.php?id=96|https://yakei.jp/japan/spot.php?i=tateishi,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+姨捨サービスエリア,長野県千曲市,36.4968,138.0953,https://www.yakei-isan.jp/spot/detail.php?id=99|https://yakei.jp/japan/spot.php?i=obasute-sa-up,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+諏訪湖サービスエリア,長野県諏訪市／岡谷市,36.0263,138.0748,https://www.yakei-isan.jp/spot/detail.php?id=100,,,日本夜景遺産（自然夜景遺産）
+姨捨駅,長野県千曲市,36.5023,138.0829,https://www.yakei-isan.jp/spot/detail.php?id=101|https://yakei.jp/japan/spot.php?i=obasute-station,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+快速 ナイトビュー姨捨,長野県長野市、千曲市,36.6422,138.1807,https://www.yakei-isan.jp/spot/detail.php?id=104,,,日本夜景遺産（施設型夜景遺産）
+松本城,長野県松本市丸の内4-1,36.2383,137.9674,https://www.yakei-isan.jp/spot/detail.php?id=109,,,日本夜景遺産（ライトアップ夜景遺産）
+上田城跡公園,長野県上田市,36.4043,138.2424,https://www.yakei-isan.jp/spot/detail.php?id=112,,,日本夜景遺産（ライトアップ夜景遺産）
+軽井沢・白糸の滝イリュージョン,長野県北佐久郡軽井沢町,36.4103,138.5811,https://www.yakei-isan.jp/spot/detail.php?id=113,,,日本夜景遺産（ライトアップ夜景遺産）
+いいやま灯籠まつり,長野県飯山市,36.8518,138.3624,https://www.yakei-isan.jp/spot/detail.php?id=114,,,日本夜景遺産（ライトアップ夜景遺産）
+竜王マウンテンパーク SORA terrace,長野県下高井郡山ノ内町,36.7762,138.4788,https://yakei.jp/japan/spot.php?i=sora,,,yakei.jp掲載
+遠見の湯,長野県下高井郡山ノ内町,36.7800,138.4163,https://yakei.jp/japan/spot.php?i=toomi,,,yakei.jp掲載
+善光寺 雲上殿,長野県長野市,36.6700,138.1887,https://yakei.jp/japan/spot.php?i=unjyouden,,,yakei.jp掲載
+旭山,長野県長野市,36.6497,138.1686,https://yakei.jp/japan/spot.php?i=asahiyama-nagano,,,yakei.jp掲載
+茶臼山,長野県長野市,36.5858,138.1211,https://yakei.jp/japan/spot.php?i=chausu,,,yakei.jp掲載
+妻女山,長野県長野市,36.5620,138.1715,https://yakei.jp/japan/spot.php?i=saijyo,,,yakei.jp掲載
+姨捨SA（下り）,長野県千曲市,36.4973,138.0955,https://yakei.jp/japan/spot.php?i=obasute-sa,,,yakei.jp掲載
+姨捨公園,長野県千曲市,36.5042,138.0933,https://yakei.jp/japan/spot.php?i=obasute-park,,,yakei.jp掲載
+名月の里 東屋,長野県千曲市,36.5026,138.0975,https://yakei.jp/japan/spot.php?i=meigetsu-azumaya,,,yakei.jp掲載
+名月の里 姪石苑,長野県千曲市,36.5039,138.0978,https://yakei.jp/japan/spot.php?i=meishien,,,yakei.jp掲載
+霧ヶ峰,長野県諏訪市,,,https://crexgroup.com/ja/travel/niche/japan-top-100-night-views/,,,夜景100選
+金華山,岐阜県岐阜市,35.4326,136.7800,https://www.yakei-isan.jp/spot/detail.php?id=115|https://yakei.jp/japan/spot.php?i=kinka,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+池田山,岐阜県池田町,35.4410,136.5082,https://www.yakei-isan.jp/spot/detail.php?id=119|https://yakei.jp/japan/spot.php?i=ikedayama,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+月見の森,岐阜県海津市,35.2134,136.5958,https://www.yakei-isan.jp/spot/detail.php?id=124,,,日本夜景遺産（自然夜景遺産）
+ぎふ長良川鵜飼,岐阜県岐阜市,35.4382,136.7706,https://www.yakei-isan.jp/spot/detail.php?id=125,,,日本夜景遺産（歴史文化夜景遺産）
+岐阜シティ・タワー43,岐阜県岐阜市,35.4105,136.7521,https://www.yakei-isan.jp/spot/detail.php?id=129|https://yakei.jp/japan/spot.php?i=gifu-city,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+岐阜城,岐阜県岐阜市,35.4339,136.7795,https://www.yakei-isan.jp/spot/detail.php?id=306|https://yakei.jp/japan/spot.php?i=gufujyo-tenshukaku,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+古川祭,岐阜県飛騨市,36.2395,137.1952,https://www.yakei-isan.jp/spot/detail.php?id=318,,,日本夜景遺産（歴史文化夜景遺産）
+岐阜県庁 展望ロビー,岐阜県岐阜市,35.3911,136.7243,https://yakei.jp/japan/spot.php?i=gifu-pref,,,yakei.jp掲載
+岐阜城近くの展望所,岐阜県岐阜市,35.4339,136.7819,https://yakei.jp/japan/spot.php?i=kinka_castle,,,yakei.jp掲載
+金華山展望公園,岐阜県岐阜市,35.4219,136.7672,https://yakei.jp/japan/spot.php?i=kinka_park,,,yakei.jp掲載
+金華山第二展望台,岐阜県岐阜市,35.4238,136.7708,https://yakei.jp/japan/spot.php?i=kinka_daini,,,yakei.jp掲載
+岐阜市役所 つかさデッキ,岐阜県岐阜市,35.4264,136.7601,https://yakei.jp/japan/spot.php?i=gifucity-tsukasa,,,yakei.jp掲載
+岐阜市役所 みどりの丘,岐阜県岐阜市,35.4265,136.7597,https://yakei.jp/japan/spot.php?i=gifucity-green,,,yakei.jp掲載
+みんなの森 ぎふメディアコスモス,岐阜県岐阜市,35.4271,136.7601,https://yakei.jp/japan/spot.php?i=gifucity-media,,,yakei.jp掲載
+OKBふれあい会館 展望ラウンジ,岐阜県岐阜市,35.3922,136.7151,https://yakei.jp/japan/spot.php?i=okb,,,yakei.jp掲載
+小倉公園,岐阜県美濃市,35.5507,136.9108,https://yakei.jp/japan/spot.php?i=ogura,,,yakei.jp掲載
+伊吹山ドライブウェイ,岐阜県不破郡関ケ原町,,,https://crexgroup.com/ja/travel/niche/japan-top-100-night-views/,,,夜景100選
+伊豆スカイライン,静岡県熱海市他,35.1098,139.0405,https://www.yakei-isan.jp/spot/detail.php?id=116,,,日本夜景遺産（自然夜景遺産）
+富士川サービスエリア,静岡県富士市,35.1600,138.6170,https://www.yakei-isan.jp/spot/detail.php?id=118,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+牧之原公園,静岡県島田市,34.8158,138.1315,https://www.yakei-isan.jp/spot/detail.php?id=121,,,日本夜景遺産（自然夜景遺産）
+日本平,静岡県静岡市,34.9754,138.4621,https://www.yakei-isan.jp/spot/detail.php?id=122|https://yakei.jp/japan/spot.php?i=yume-terrace,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+白尾山公園,静岡県富士宮市,35.2128,138.5971,https://www.yakei-isan.jp/spot/detail.php?id=123,,,日本夜景遺産（自然夜景遺産）
+岳南電車（岳南鉄道）,静岡県富士市,35.1619,138.6951,https://www.yakei-isan.jp/spot/detail.php?id=130,,,日本夜景遺産（施設型夜景遺産）
+御殿場桜まつり・夜桜ライトアップ,静岡県御殿場市東田中,35.2888,138.9501,https://www.yakei-isan.jp/spot/detail.php?id=135,,,日本夜景遺産（ライトアップ夜景遺産）
+清水エスパルスドリームプラザ 観覧車「ドリームスカイ」,静岡県静岡市,35.0101,138.4915,https://www.yakei-isan.jp/spot/detail.php?id=237,,,日本夜景遺産（施設型夜景遺産）
+梶原山公園,静岡県静岡市,35.0232,138.4253,https://www.yakei-isan.jp/spot/detail.php?id=238,,,日本夜景遺産（自然夜景遺産）
+御殿場高原 時之栖イルミネーション「ひかりのすみか」,静岡県御殿場市,35.2357,138.9207,https://www.yakei-isan.jp/spot/detail.php?id=294,,,日本夜景遺産（ライトアップ夜景遺産）
+沼津港大型展望水門「びゅうお」,静岡県沼津市,35.0813,138.8519,https://www.yakei-isan.jp/spot/detail.php?id=310,,,日本夜景遺産（ライトアップ夜景遺産）
+熱海城,静岡県熱海市,35.0867,139.0792,https://yakei.jp/japan/spot.php?i=atami,,,yakei.jp掲載
+熱海市桜木町,静岡県熱海市,35.0863,139.0698,https://yakei.jp/japan/spot.php?i=atami_sakuragi,,,yakei.jp掲載
+錦崎庭園,静岡県熱海市,35.0855,139.0808,https://yakei.jp/japan/spot.php?i=nishikizaki,,,yakei.jp掲載
+十国峠展望台,静岡県熱海市,35.1277,139.0412,https://yakei.jp/japan/spot.php?i=jyukkoku,,,yakei.jp掲載
+十国峠無料休憩所,静岡県田方郡函南町,35.1270,139.0371,https://yakei.jp/japan/spot.php?i=jyukkokutouge,,,yakei.jp掲載
+富士箱根ランド,静岡県田方郡函南町,35.1702,139.0206,https://yakei.jp/japan/spot.php?i=fujihakone,,,yakei.jp掲載
+牛原山,静岡県賀茂郡松崎町,34.7457,138.7801,https://yakei.jp/japan/spot.php?i=ushibarayama,,,yakei.jp掲載
+伊東公園,静岡県伊東市,34.9761,139.0911,https://yakei.jp/japan/spot.php?i=ito,,,yakei.jp掲載
+熱川温泉さくらやまパーク,静岡県賀茂郡東伊豆町,34.8178,139.0710,https://yakei.jp/japan/spot.php?i=atagawa,,,yakei.jp掲載
+稲取ふれあいの森,静岡県賀茂郡東伊豆町,34.7839,139.0454,https://yakei.jp/japan/spot.php?i=inatori,,,yakei.jp掲載
+浅間山フライトエリア,静岡県賀茂郡東伊豆町,34.7998,139.0357,https://yakei.jp/japan/spot.php?i=sengen_fly,,,yakei.jp掲載
+河津七滝ループ橋,静岡県賀茂郡河津町,34.7918,138.9387,https://yakei.jp/japan/spot.php?i=nanadaru,,,yakei.jp掲載
+山原,静岡県静岡市清水区,35.0577,138.4499,https://yakei.jp/japan/spot.php?i=yanbara,,,yakei.jp掲載
+蔵王山展望台,愛知県田原市,34.6846,137.2571,https://www.yakei-isan.jp/spot/detail.php?id=117,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+東山スカイタワー,愛知県名古屋市,35.1566,136.9726,https://www.yakei-isan.jp/spot/detail.php?id=126|https://yakei.jp/japan/spot.php?i=sky-tower,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載 / 夜景100選
+ツインアーチ138,愛知県一宮市,35.3577,136.8026,https://www.yakei-isan.jp/spot/detail.php?id=127,,,日本夜景遺産（施設型夜景遺産）
+中部電力MIRAI TOWER,愛知県名古屋市,35.1721,136.9032,https://www.yakei-isan.jp/spot/detail.php?id=128,,,日本夜景遺産（施設型夜景遺産）
+電照菊,愛知県田原市,34.5962,137.0595,https://www.yakei-isan.jp/spot/detail.php?id=132,,,日本夜景遺産（ライトアップ夜景遺産）
+ラグーナテンボス,愛知県蒲郡市,34.8090,137.2648,https://www.yakei-isan.jp/spot/detail.php?id=133,,,日本夜景遺産（ライトアップ夜景遺産）
+ミッドランドスクエア 屋外展望台「スカイプロムナード」,愛知県名古屋市,35.1705,136.8851,https://www.yakei-isan.jp/spot/detail.php?id=265|https://yakei.jp/japan/spot.php?i=midland,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+JRセントラルタワーズ,愛知県名古屋市中村区,35.1723,136.8828,https://yakei.jp/japan/spot.php?i=towers,,,yakei.jp掲載
+スカイストリート,愛知県名古屋市中村区,35.1721,136.8832,https://yakei.jp/japan/spot.php?i=sky-street,,,yakei.jp掲載
+見附公園 ガリバーの丘,愛知県名古屋市千種区,35.1603,136.9607,https://yakei.jp/japan/spot.php?i=mitsuke,,,yakei.jp掲載
+平和公園,愛知県名古屋市千種区,35.1716,136.9830,https://yakei.jp/japan/spot.php?i=heiwa-park,,,yakei.jp掲載
+MIRAI TOWER（名古屋テレビ塔）,愛知県名古屋市中区,35.1725,136.9083,https://yakei.jp/japan/spot.php?i=nagoya-tv,,,yakei.jp掲載
+オアシス２１,愛知県名古屋市東区,35.1706,136.9097,https://yakei.jp/japan/spot.php?i=oasis,,,yakei.jp掲載
+愛知芸術文化センター 展望回廊,愛知県名古屋市東区,35.1709,136.9112,https://yakei.jp/japan/spot.php?i=aichi_art,,,yakei.jp掲載
+滝の水公園,愛知県名古屋市緑区,35.0924,136.9770,https://yakei.jp/japan/spot.php?i=takinomizu,,,yakei.jp掲載
+滝の水中央公園,愛知県名古屋市緑区,35.0845,136.9732,https://yakei.jp/japan/spot.php?i=takinomizu_center,,,yakei.jp掲載
+千句塚公園,愛知県名古屋市緑区,35.0908,136.9505,https://yakei.jp/japan/spot.php?i=senkuzuka,,,yakei.jp掲載
+白山神社,愛知県小牧市,35.3253,136.9965,https://yakei.jp/japan/spot.php?i=hakusan,,,yakei.jp掲載
+定光寺,愛知県瀬戸市,35.2801,137.0910,https://yakei.jp/japan/spot.php?i=jyoukouji,,,yakei.jp掲載
+伊勢志摩スカイライン,三重県伊勢市,34.4598,136.7814,https://www.yakei-isan.jp/spot/detail.php?id=120,,,日本夜景遺産（自然夜景遺産）
+四日市港ポートビル,三重県四日市市,34.9929,136.6497,https://www.yakei-isan.jp/spot/detail.php?id=131,,,日本夜景遺産（施設型夜景遺産）
+なばなの里 イルミネーション,三重県桑名市,35.0818,136.6968,https://www.yakei-isan.jp/spot/detail.php?id=134,,,日本夜景遺産（ライトアップ夜景遺産）
+四日市コンビナート夜景クルーズ,三重県四日市市,34.9525,136.6290,https://www.yakei-isan.jp/spot/detail.php?id=255,,,日本夜景遺産（ライトアップ夜景遺産）
+伊勢湾台風記念館,三重県桑名市,35.0324,136.7227,https://yakei.jp/japan/spot.php?i=twister,,,yakei.jp掲載
+湾岸長島PA,三重県桑名市,35.0368,136.7312,https://yakei.jp/japan/spot.php?i=nagashima-pa,,,yakei.jp掲載
+イオンタウン桑名新西方 みはらしデッキ,三重県桑名市,35.0668,136.6574,https://yakei.jp/japan/spot.php?i=aeon-kuwana,,,yakei.jp掲載
+陽だまり展望広場,三重県桑名市,35.0929,136.6412,https://yakei.jp/japan/spot.php?i=hidamari,,,yakei.jp掲載
+星見ヶ丘,三重県桑名市,35.0691,136.6364,https://yakei.jp/japan/spot.php?i=hoshimi,,,yakei.jp掲載
+多度山展望台,三重県桑名市,35.1447,136.6248,https://yakei.jp/japan/spot.php?i=tado,,,yakei.jp掲載
+藤が丘デザイン公園,三重県桑名市,35.0763,136.6503,https://yakei.jp/japan/spot.php?i=design,,,yakei.jp掲載
+オナーズヒル白梅の丘 展望公園,三重県三重郡朝日町,35.0389,136.6613,https://yakei.jp/japan/spot.php?i=ownerhill,,,yakei.jp掲載
+垂坂公園・羽津山緑地,三重県四日市市,35.0005,136.6227,https://yakei.jp/japan/spot.php?i=tarusaka,,,yakei.jp掲載
+南部丘陵公園,三重県四日市市,34.9422,136.5823,https://yakei.jp/japan/spot.php?i=nanbu,,,yakei.jp掲載
+釆女町公園,三重県四日市市,34.9154,136.5753,https://yakei.jp/japan/spot.php?i=umene,,,yakei.jp掲載
+伊坂ダム,三重県四日市市,35.0385,136.6185,https://yakei.jp/japan/spot.php?i=isaka,,,yakei.jp掲載
+霞ヶ浦緑地公園,三重県四日市市,34.9830,136.6484,https://yakei.jp/japan/spot.php?i=kasumigaura-park,,,yakei.jp掲載
+比叡山ドライブウェイ,滋賀県大津市,35.0657,135.8290,https://www.yakei-isan.jp/spot/detail.php?id=137|https://yakei.jp/japan/spot.php?i=hiei_hotel,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+奥比叡ドライブウェイ,滋賀県大津市,35.1012,135.8538,https://www.yakei-isan.jp/spot/detail.php?id=138,,,日本夜景遺産（自然夜景遺産）
+大津サービスエリア,滋賀県大津市,34.9968,135.8667,https://www.yakei-isan.jp/spot/detail.php?id=156|https://yakei.jp/japan/spot.php?i=ootsu-sa-down,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+石山寺 紅葉ライトアップ,滋賀県大津市,34.9604,135.9024,https://www.yakei-isan.jp/spot/detail.php?id=174,,,日本夜景遺産（ライトアップ夜景遺産）
+夢見ヶ丘 比叡山ドライブウエイ,滋賀県大津市,35.0513,135.8390,https://yakei.jp/japan/spot.php?i=yumemi,,,yakei.jp掲載
+峰道レストラン 奥比叡山ドライブウエイ,滋賀県大津市,35.0788,135.8391,https://yakei.jp/japan/spot.php?i=minemichi,,,yakei.jp掲載
+大津SA（上り）,滋賀県大津市,34.9976,135.8695,https://yakei.jp/japan/spot.php?i=ootsu-sa,,,yakei.jp掲載
+岩間山,滋賀県大津市,34.9402,135.8831,https://yakei.jp/japan/spot.php?i=iwamayama,,,yakei.jp掲載
+フォレオ大津一里山 新幹線展望テラス,滋賀県大津市,34.9739,135.9339,https://yakei.jp/japan/spot.php?i=foleo,,,yakei.jp掲載
+牟礼山 展望台,滋賀県大津市,34.9761,135.9663,https://yakei.jp/japan/spot.php?i=mureyama,,,yakei.jp掲載
+鶴の里歩道橋,滋賀県大津市,34.9956,135.8724,https://yakei.jp/japan/spot.php?i=tsurunosato,,,yakei.jp掲載
+高観音近松寺,滋賀県大津市,35.0066,135.8581,https://yakei.jp/japan/spot.php?i=takakannon,,,yakei.jp掲載
+イオンモール草津 展望台,滋賀県草津市,34.9981,135.9108,https://yakei.jp/japan/spot.php?i=aeon-kusatsu,,,yakei.jp掲載
+竜王山,滋賀県栗東市,34.9631,136.0275,https://yakei.jp/japan/spot.php?i=ryuouzan_shiga,,,yakei.jp掲載
+将軍塚・東山山頂公園,京都府京都市,35.0001,135.7861,https://www.yakei-isan.jp/spot/detail.php?id=136,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+万灯呂山展望台,京都府井手町,34.8134,135.8170,https://www.yakei-isan.jp/spot/detail.php?id=140,,,日本夜景遺産（自然夜景遺産）
+大内峠一字観公園,京都府与謝郡与謝野町,35.5655,135.1355,https://www.yakei-isan.jp/spot/detail.php?id=151,,,日本夜景遺産（自然夜景遺産）
+ニデック京都タワー,京都府京都市,34.9876,135.7572,https://www.yakei-isan.jp/spot/detail.php?id=164|https://yakei.jp/japan/spot.php?i=kyoto,,,日本夜景遺産（ライトアップ夜景遺産） / yakei.jp掲載
+京都 花灯路（東山・嵐山）,京都府京都市,35.0055,135.7820,https://www.yakei-isan.jp/spot/detail.php?id=172,,,日本夜景遺産（ライトアップ夜景遺産）
+高台寺 夜間特別拝観,京都府京都市,35.0004,135.7797,https://www.yakei-isan.jp/spot/detail.php?id=173,,,日本夜景遺産（ライトアップ夜景遺産）
+光のページェント TWINKLE JOYO,京都府城陽市,34.8550,135.7950,https://www.yakei-isan.jp/spot/detail.php?id=320,,,日本夜景遺産（ライトアップ夜景遺産）
+四明嶽駐車場 比叡山ドライブウエイ,京都府京都市左京区,35.0655,135.8316,https://yakei.jp/japan/spot.php?i=shimeidake,,,yakei.jp掲載
+四明嶽手前駐車場 比叡山ドライブウエイ,京都府京都市左京区,35.0646,135.8340,https://yakei.jp/japan/spot.php?i=shimeidake_near,,,yakei.jp掲載
+将軍塚 市営展望台,京都府京都市東山区,35.0001,135.7877,https://yakei.jp/japan/spot.php?i=shogun,,,yakei.jp掲載
+将軍塚青龍殿 大舞台,京都府京都市山科区,35.0026,135.7874,https://yakei.jp/japan/spot.php?i=daibutai,,,yakei.jp掲載
+将軍塚青龍殿 西展望台,京都府京都市山科区,35.0018,135.7868,https://yakei.jp/japan/spot.php?i=dainichi,,,yakei.jp掲載
+京都駅 空中広場,京都府京都市下京区,34.9858,135.7574,https://yakei.jp/japan/spot.php?i=kyoto-st,,,yakei.jp掲載
+京都駅 空中経路,京都府京都市下京区,34.9861,135.7593,https://yakei.jp/japan/spot.php?i=kuchukeiro,,,yakei.jp掲載
+京都駅 室町小路広場,京都府京都市下京区,34.9861,135.7586,https://yakei.jp/japan/spot.php?i=kyoto-muromachi,,,yakei.jp掲載
+京都駅 烏丸小路広場,京都府京都市下京区,34.9860,135.7599,https://yakei.jp/japan/spot.php?i=kyoto-karasuma,,,yakei.jp掲載
+京見峠,京都府京都市北区,35.0709,135.7183,https://yakei.jp/japan/spot.php?i=kyoumitouge,,,yakei.jp掲載
+船岡山公園,京都府京都市北区,35.0398,135.7426,https://yakei.jp/japan/spot.php?i=hunaoka,,,yakei.jp掲載
+双ヶ丘,京都府京都市右京区,35.0238,135.7130,https://yakei.jp/japan/spot.php?i=narabigaoka,,,yakei.jp掲載
+小塩山,京都府京都市西京区,34.9652,135.6441,https://yakei.jp/japan/spot.php?i=oshio,,,yakei.jp掲載
+五月山,大阪府池田市,34.8375,135.4298,https://www.yakei-isan.jp/spot/detail.php?id=141,,,日本夜景遺産（自然夜景遺産）
+空中庭園展望台,大阪府大阪市,34.7053,135.4880,https://www.yakei-isan.jp/spot/detail.php?id=157,,,日本夜景遺産（施設型夜景遺産） / 夜景100選
+さきしまCOSMO TOWER展望台,大阪府大阪市,34.6381,135.4126,https://www.yakei-isan.jp/spot/detail.php?id=158,,,日本夜景遺産（施設型夜景遺産）
+通天閣,大阪府大阪市浪速区,34.6525,135.5041,https://www.yakei-isan.jp/spot/detail.php?id=159,,,日本夜景遺産（施設型夜景遺産）
+あべのハルカスの展望台「ハルカス３００」,大阪府大阪市,34.6459,135.5121,https://www.yakei-isan.jp/spot/detail.php?id=162|https://yakei.jp/japan/spot.php?i=harukas,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載 / 夜景100選
+東大阪市役所22階展望ロビー,大阪府東大阪市,34.6792,135.6007,https://www.yakei-isan.jp/spot/detail.php?id=163,,,日本夜景遺産（施設型夜景遺産）
+大阪・光の饗宴,大阪府大阪市,34.6919,135.4940,https://www.yakei-isan.jp/spot/detail.php?id=168,,,日本夜景遺産（ライトアップ夜景遺産）
+大阪城,大阪府大阪市,34.6869,135.5189,https://www.yakei-isan.jp/spot/detail.php?id=169,,,日本夜景遺産（ライトアップ夜景遺産）
+天満橋・天神橋・難波橋（浪華三大橋ライトアップ）,大阪府大阪市,34.6918,135.5093,https://www.yakei-isan.jp/spot/detail.php?id=171,,,日本夜景遺産（ライトアップ夜景遺産）
+天保山大観覧車,大阪府大阪市,34.6563,135.4288,https://www.yakei-isan.jp/spot/detail.php?id=273,,,日本夜景遺産（施設型夜景遺産）
+スターゲイトホテル関西エアポート,大阪府泉佐野市,34.4112,135.2973,https://www.yakei-isan.jp/spot/detail.php?id=307,,,日本夜景遺産（施設型夜景遺産）
+梅田スカイビル空中庭園,大阪府大阪市北区,34.7053,135.4901,https://yakei.jp/japan/spot.php?i=sky-build,,,yakei.jp掲載
+グランフロント大阪 南館テラスガーデン,大阪府大阪市北区,34.7040,135.4949,https://yakei.jp/japan/spot.php?i=gfo-south,,,yakei.jp掲載
+グランフロント大阪 北館テラスガーデン,大阪府大阪市北区,34.7058,135.4940,https://yakei.jp/japan/spot.php?i=gfo-north,,,yakei.jp掲載
+グランフロント大阪 北館7階デッキ,大阪府大阪市北区,34.7059,135.4947,https://yakei.jp/japan/spot.php?i=gfo-north-7th,,,yakei.jp掲載
+ノースゲートビルディング 風の広場,大阪府大阪市北区,34.7031,135.4950,https://yakei.jp/japan/spot.php?i=northbuild,,,yakei.jp掲載
+サウスゲートビルディング 太陽の広場,大阪府大阪市北区,34.7015,135.4968,https://yakei.jp/japan/spot.php?i=southgate,,,yakei.jp掲載
+ブリーゼタワー,大阪府大阪市北区,34.6988,135.4939,https://yakei.jp/japan/spot.php?i=breeze,,,yakei.jp掲載
+梅田阪急ビル 展望ロビー,大阪府大阪市北区,34.7023,135.4991,https://yakei.jp/japan/spot.php?i=umedahankyu,,,yakei.jp掲載
+阪急グランドビル,大阪府大阪市北区,34.7031,135.4990,https://yakei.jp/japan/spot.php?i=hankyu-ground,,,yakei.jp掲載
+大阪駅前 第3ビル,大阪府大阪市北区,34.6988,135.4993,https://yakei.jp/japan/spot.php?i=osaka_3rd,,,yakei.jp掲載
+あべのルシアス,大阪府大阪市阿倍野区,34.6467,135.5110,https://yakei.jp/japan/spot.php?i=lucias,,,yakei.jp掲載
+ぼくらの広場,大阪府東大阪市,34.6625,135.6681,https://yakei.jp/japan/spot.php?i=bokura,,,yakei.jp掲載
+淀屋橋スカイテラス,大阪府大阪市中央区,34.6923,135.5014,https://yakei.jp/japan/spot.php?i=yodoyabashi,,,yakei.jp掲載
+夕日駐車場 信貴生駒スカイライン,大阪府東大阪市,34.6865,135.6745,https://yakei.jp/japan/spot.php?i=ikomadaiichi,,,yakei.jp掲載
+パノラマ駐車場 信貴生駒スカイライン,大阪府東大阪市,34.6722,135.6746,https://yakei.jp/japan/spot.php?i=kongou,,,yakei.jp掲載
+十三峠 信貴生駒スカイライン,大阪府八尾市,34.6352,135.6613,https://yakei.jp/japan/spot.php?i=jyusan,,,yakei.jp掲載
+立石越え 信貴生駒スカイライン,大阪府八尾市,34.6250,135.6604,https://yakei.jp/japan/spot.php?i=tateishigoe,,,yakei.jp掲載
+高安山 信貴生駒スカイライン,大阪府八尾市,34.6135,135.6535,https://yakei.jp/japan/spot.php?i=shigi_cable,,,yakei.jp掲載
+摩耶山・掬星台,兵庫県神戸市,34.7342,135.2041,https://www.yakei-isan.jp/spot/detail.php?id=142|https://yakei.jp/japan/spot.php?i=maya,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+鉢巻展望台,兵庫県神戸市,34.7479,135.2186,https://www.yakei-isan.jp/spot/detail.php?id=143|https://yakei.jp/japan/spot.php?i=hachimaki,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+六甲山・天覧台,兵庫県神戸市,34.7520,135.2350,https://www.yakei-isan.jp/spot/detail.php?id=144|https://yakei.jp/japan/spot.php?i=tenran,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+六甲ガーデンテラス,兵庫県神戸市,34.7641,135.2445,https://www.yakei-isan.jp/spot/detail.php?id=145|https://yakei.jp/japan/spot.php?i=garden,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+ポートアイランド北公園,兵庫県神戸市,34.6771,135.1971,https://www.yakei-isan.jp/spot/detail.php?id=146,,,日本夜景遺産（自然夜景遺産）
+メリケンパーク＆モザイクガーデン,兵庫県神戸市,34.6832,135.1875,https://www.yakei-isan.jp/spot/detail.php?id=147|https://yakei.jp/japan/spot.php?i=meriken-park,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+ビーナスブリッジ,兵庫県神戸市,34.6947,135.1773,https://www.yakei-isan.jp/spot/detail.php?id=148,,,日本夜景遺産（自然夜景遺産）
+道の駅あわじ,兵庫県淡路市,34.6013,135.0069,https://www.yakei-isan.jp/spot/detail.php?id=152,,,日本夜景遺産（自然夜景遺産）
+ポーアイしおさい公園,兵庫県神戸市中央区港島,34.6688,135.1976,https://www.yakei-isan.jp/spot/detail.php?id=153,,,日本夜景遺産（自然夜景遺産）
+伊丹スカイパーク,兵庫県伊丹市森本7-1-1,34.7791,135.4347,https://www.yakei-isan.jp/spot/detail.php?id=154,,,日本夜景遺産（自然夜景遺産）
+東六甲展望台,兵庫県西宮市,34.7804,135.2775,https://www.yakei-isan.jp/spot/detail.php?id=155|https://yakei.jp/japan/spot.php?i=royuu,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+自然体感展望台 六甲枝垂れ,兵庫県神戸市六甲山町五介山1877-9,34.7643,135.2426,https://www.yakei-isan.jp/spot/detail.php?id=160|https://yakei.jp/japan/spot.php?i=shidare,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+神戸市役所1号館24階展望ロビー,兵庫県神戸市,34.6892,135.1922,https://www.yakei-isan.jp/spot/detail.php?id=161,,,日本夜景遺産（施設型夜景遺産）
+明石海峡大橋,兵庫県神戸市,34.6159,134.9914,https://www.yakei-isan.jp/spot/detail.php?id=165,,,日本夜景遺産（ライトアップ夜景遺産）
+神戸ポートタワー,兵庫県神戸市,34.6826,135.1845,https://www.yakei-isan.jp/spot/detail.php?id=167|https://yakei.jp/japan/spot.php?i=kobe-tower,,,日本夜景遺産（ライトアップ夜景遺産） / yakei.jp掲載
+姫路城,兵庫県姫路市,34.8390,134.6863,https://www.yakei-isan.jp/spot/detail.php?id=170,,,日本夜景遺産（ライトアップ夜景遺産）
+神戸ルミナリエ,兵庫県神戸市,34.7014,135.1252,https://www.yakei-isan.jp/spot/detail.php?id=176,,,日本夜景遺産（ライトアップ夜景遺産）
+天狗岩,兵庫県神戸市灘区,34.7543,135.2450,https://yakei.jp/japan/spot.php?i=tenguiwa,,,yakei.jp掲載
+六甲山記念碑台,兵庫県神戸市灘区,34.7569,135.2301,https://yakei.jp/japan/spot.php?i=kinehi,,,yakei.jp掲載
+市章山,兵庫県神戸市中央区,34.7031,135.1804,https://yakei.jp/japan/spot.php?i=shisho,,,yakei.jp掲載
+錨山,兵庫県神戸市中央区,34.7018,135.1798,https://yakei.jp/japan/spot.php?i=ikari,,,yakei.jp掲載
+神戸ポートタワー 屋上デッキ,兵庫県神戸市中央区,34.6826,135.1868,https://yakei.jp/japan/spot.php?i=kobe-tower-roof,,,yakei.jp掲載
+信貴生駒スカイライン,奈良県生駒市,34.6439,135.6535,https://www.yakei-isan.jp/spot/detail.php?id=139|https://yakei.jp/japan/spot.php?i=kanenonaru,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+若草山,奈良県奈良市,34.6911,135.8457,https://www.yakei-isan.jp/spot/detail.php?id=149|https://yakei.jp/japan/spot.php?i=wakakusa,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+ライトアッププロムナード・なら,奈良県奈良市,34.6850,135.8414,https://www.yakei-isan.jp/spot/detail.php?id=166,,,日本夜景遺産（ライトアップ夜景遺産）
+生駒山上遊園地,奈良県生駒市,34.6792,135.6766,https://www.yakei-isan.jp/spot/detail.php?id=319,,,日本夜景遺産（施設型夜景遺産）
+高円山頂上展望所,奈良県奈良市,34.6672,135.8691,https://yakei.jp/japan/spot.php?i=takamado_top,,,yakei.jp掲載
+高円山大和三山展望所,奈良県奈良市,34.6650,135.8615,https://yakei.jp/japan/spot.php?i=takamado_sanzan,,,yakei.jp掲載
+高円山展望所,奈良県奈良市,34.6656,135.8589,https://yakei.jp/japan/spot.php?i=takamado,,,yakei.jp掲載
+高峰SA,奈良県奈良市,34.6139,135.8856,https://yakei.jp/japan/spot.php?i=takamine-sa,,,yakei.jp掲載
+パノラマ駐車場近く 信貴生駒スカイライン,奈良県生駒市,34.6723,135.6771,https://yakei.jp/japan/spot.php?i=kongou_near,,,yakei.jp掲載
+オーベルジュ・ド・ぷれざんす 桜井（磐余の邑）,奈良県桜井市,34.4900,135.8397,https://yakei.jp/japan/spot.php?i=plaisance-sakurai,,,yakei.jp掲載
+宝山寺,奈良県生駒市,34.6858,135.6869,https://yakei.jp/japan/spot.php?i=houzan,,,yakei.jp掲載
+鷲ヶ峰コスモスパーク,和歌山県有田川町,34.0928,135.2299,https://www.yakei-isan.jp/spot/detail.php?id=150,,,日本夜景遺産（自然夜景遺産）
+橋杭岩ライトアップ,和歌山県東牟婁郡,33.4881,135.7936,https://www.yakei-isan.jp/spot/detail.php?id=175,,,日本夜景遺産（ライトアップ夜景遺産）
+紀ノ川SA（下り）,和歌山県和歌山市,34.2749,135.2476,https://yakei.jp/japan/spot.php?i=kinokawa-sa,,,yakei.jp掲載
+紀ノ川SA（上り）,和歌山県和歌山市,34.2756,135.2494,https://yakei.jp/japan/spot.php?i=kinokawa-sa-up,,,yakei.jp掲載
+雑賀崎,和歌山県和歌山市,34.1904,135.1474,https://yakei.jp/japan/spot.php?i=zakkazaki,,,yakei.jp掲載
+雑賀崎灯台,和歌山県和歌山市,34.1883,135.1409,https://yakei.jp/japan/spot.php?i=saikazaki_lighthouse,,,yakei.jp掲載
+雑賀崎 北,和歌山県和歌山市,34.1929,135.1441,https://yakei.jp/japan/spot.php?i=saikazaki_north,,,yakei.jp掲載
+紀ノ川サンシャイン台,和歌山県和歌山市,34.2747,135.2085,https://yakei.jp/japan/spot.php?i=kinokawa,,,yakei.jp掲載
+最初ヶ峰展望所,和歌山県紀の川市,34.2400,135.3708,https://yakei.jp/japan/spot.php?i=saisyo,,,yakei.jp掲載
+寺山スカイスポーツ,和歌山県紀の川市,34.2418,135.3827,https://yakei.jp/japan/spot.php?i=terayama,,,yakei.jp掲載
+葛城山展望台,和歌山県紀の川市,34.3476,135.4334,https://yakei.jp/japan/spot.php?i=katsuragi_tenboudai,,,yakei.jp掲載
+国城神社,和歌山県橋本市,34.2908,135.6103,https://yakei.jp/japan/spot.php?i=kunigi,,,yakei.jp掲載
+高野口公園,和歌山県橋本市,34.3105,135.5575,https://yakei.jp/japan/spot.php?i=koyaguchi,,,yakei.jp掲載
+高野山町石道展望台,和歌山県伊都郡九度山町,34.2914,135.5437,https://yakei.jp/japan/spot.php?i=ishimichi,,,yakei.jp掲載
+和歌山城,和歌山県和歌山市一番丁,,,https://crexgroup.com/ja/travel/niche/japan-top-100-night-views/,,,夜景100選
+道の駅はわい,鳥取県東伯郡湯梨浜町,35.4943,133.8875,https://www.yakei-isan.jp/spot/detail.php?id=181|https://yakei.jp/japan/spot.php?i=hawaii,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+鳥取砂丘,鳥取県鳥取市,35.5329,134.2195,https://yakei.jp/japan/spot.php?i=sakyu,,,yakei.jp掲載
+霊石山,鳥取県鳥取市,35.4124,134.2130,https://yakei.jp/japan/spot.php?i=reisekizan,,,yakei.jp掲載
+用瀬PA,鳥取県鳥取市,35.3559,134.1976,https://yakei.jp/japan/spot.php?i=mochigase,,,yakei.jp掲載
+中山展望台,鳥取県八頭郡八頭町,35.4153,134.2352,https://yakei.jp/japan/spot.php?i=nakayama,,,yakei.jp掲載
+ハワイ風土記館,鳥取県東伯郡湯梨浜町,35.5027,133.8813,https://yakei.jp/japan/spot.php?i=fudoki,,,yakei.jp掲載
+鉢伏山,鳥取県東伯郡湯梨浜町,35.4536,133.9474,https://yakei.jp/japan/spot.php?i=hachibuse,,,yakei.jp掲載 / 夜景100選
+蜘ヶ家山,鳥取県東伯郡北栄町,35.4703,133.7995,https://yakei.jp/japan/spot.php?i=kumogaiyama,,,yakei.jp掲載
+壺瓶山,鳥取県米子市,35.4454,133.4184,https://yakei.jp/japan/spot.php?i=tsubobin,,,yakei.jp掲載
+赤松眺海 展望駐車場,鳥取県西伯郡大山町,35.4066,133.4785,https://yakei.jp/japan/spot.php?i=akamatsu,,,yakei.jp掲載
+大山ペンション 展望駐車場,鳥取県西伯郡伯耆町,35.3806,133.4702,https://yakei.jp/japan/spot.php?i=daisen,,,yakei.jp掲載
+パイロット,鳥取県西伯郡伯耆町,35.3885,133.5035,https://yakei.jp/japan/spot.php?i=pailot,,,yakei.jp掲載
+霊鷲山,鳥取県鳥取市,,,https://crexgroup.com/ja/travel/niche/japan-top-100-night-views/,,,夜景100選
+由志園イルミネーション,島根県松江市,35.4908,133.1753,https://www.yakei-isan.jp/spot/detail.php?id=256,,,日本夜景遺産（ライトアップ夜景遺産）
+松江水燈路,島根県松江市,35.4751,133.0316,https://www.yakei-isan.jp/spot/detail.php?id=282,,,日本夜景遺産（施設型夜景遺産）
+田和山史跡公園,島根県松江市,35.4384,133.0542,https://yakei.jp/japan/spot.php?i=tawayama,,,yakei.jp掲載
+山陰合同銀行本店 展望室,島根県松江市,35.4660,133.0544,https://yakei.jp/japan/spot.php?i=sanin-bank,,,yakei.jp掲載
+白潟公園,島根県松江市,35.4632,133.0530,https://yakei.jp/japan/spot.php?i=shirakata,,,yakei.jp掲載
+島根県立美術館 岸公園,島根県松江市,35.4600,133.0521,https://yakei.jp/japan/spot.php?i=shimane-art,,,yakei.jp掲載
+星上峠展望台,島根県松江市,35.3940,133.1398,https://yakei.jp/japan/spot.php?i=hoshigami,,,yakei.jp掲載
+ベタ踏み坂（江島大橋）,島根県松江市,35.5191,133.1999,https://yakei.jp/japan/spot.php?i=betabumizaka,,,yakei.jp掲載
+宍道湖SA（上り）,島根県松江市,35.4255,133.0137,https://yakei.jp/japan/spot.php?i=shinjiko-sa-up,,,yakei.jp掲載
+宍道湖SA（下り）,島根県松江市,35.4260,133.0167,https://yakei.jp/japan/spot.php?i=shinjiko-sa-down,,,yakei.jp掲載
+松江市宍道 ふるさと森林公園,島根県松江市,35.3864,132.8943,https://yakei.jp/japan/spot.php?i=furusato-shinrin,,,yakei.jp掲載
+大庭空山展望台,島根県松江市,35.4182,133.0776,https://yakei.jp/japan/spot.php?i=sorayama,,,yakei.jp掲載
+枕木山,島根県松江市,35.5363,133.1285,https://yakei.jp/japan/spot.php?i=makuragi,,,yakei.jp掲載
+一ノ谷公園,島根県出雲市,35.3583,132.7710,https://yakei.jp/japan/spot.php?i=ichinotani,,,yakei.jp掲載
+宍道湖グリーンパーク,島根県出雲市園町,,,https://crexgroup.com/ja/travel/niche/japan-top-100-night-views/,,,夜景100選
+鷲羽山,岡山県倉敷市,34.4349,133.8066,https://www.yakei-isan.jp/spot/detail.php?id=177,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+鷲羽山スカイライン,岡山県倉敷市,34.5098,133.7720,https://www.yakei-isan.jp/spot/detail.php?id=239,,,日本夜景遺産（自然夜景遺産）
+倉敷美観地区,岡山県倉敷市,34.5957,133.7669,https://www.yakei-isan.jp/spot/detail.php?id=286,,,日本夜景遺産（ライトアップ夜景遺産）
+芥子山公園,岡山県岡山市東区,34.6716,134.0156,https://yakei.jp/japan/spot.php?i=keshigoyama,,,yakei.jp掲載
+岡山城 天守閣,岡山県岡山市北区,34.6654,133.9361,https://yakei.jp/japan/spot.php?i=okayamajyo,,,yakei.jp掲載
+吉備サービスエリア(下り),岡山県岡山市北区,34.6915,133.8720,https://yakei.jp/japan/spot.php?i=kibi-sa,,,yakei.jp掲載
+笠井山公園,岡山県岡山市北区,34.7178,133.9372,https://yakei.jp/japan/spot.php?i=kasaiyama,,,yakei.jp掲載
+笠井山霊園,岡山県岡山市北区,34.7202,133.9431,https://yakei.jp/japan/spot.php?i=kasaiyama_parking,,,yakei.jp掲載
+金甲山 東光寺山付近,岡山県岡山市南区,34.5619,133.9784,https://yakei.jp/japan/spot.php?i=kinkouzan-toukouji,,,yakei.jp掲載
+金甲山山頂,岡山県玉野市,34.5590,133.9644,https://yakei.jp/japan/spot.php?i=kinkouzan-top,,,yakei.jp掲載
+金甲山 展望所,岡山県玉野市,34.5606,133.9647,https://yakei.jp/japan/spot.php?i=kinkouzan,,,yakei.jp掲載
+円通寺公園,岡山県倉敷市,34.5398,133.6619,https://yakei.jp/japan/spot.php?i=entsuji-park,,,yakei.jp掲載
+円通寺,岡山県倉敷市,34.5404,133.6635,https://yakei.jp/japan/spot.php?i=entsuji,,,yakei.jp掲載
+円通寺展望台用 駐車場,岡山県倉敷市,34.5406,133.6643,https://yakei.jp/japan/spot.php?i=entsuji-parking,,,yakei.jp掲載
+亀島山花と緑の丘公園 中腹,岡山県倉敷市,34.5323,133.7291,https://yakei.jp/japan/spot.php?i=kamejimayama-mid,,,yakei.jp掲載
+亀島山花と緑の丘公園,岡山県倉敷市,34.5331,133.7297,https://yakei.jp/japan/spot.php?i=kamejimayama,,,yakei.jp掲載
+祇園神社,岡山県倉敷市,34.4368,133.7952,https://yakei.jp/japan/spot.php?i=gion,,,yakei.jp掲載
+千光寺公園,広島県尾道市,34.4110,133.1943,https://www.yakei-isan.jp/spot/detail.php?id=178,,,日本夜景遺産（自然夜景遺産）
+灰ヶ峰,広島県呉市,34.2691,132.5763,https://www.yakei-isan.jp/spot/detail.php?id=179,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+厳島神社,広島県宮島町,34.2966,132.3175,https://www.yakei-isan.jp/spot/detail.php?id=186,,,日本夜景遺産（ライトアップ夜景遺産）
+ひろしまドリミネーション,広島県広島市,34.3896,132.4544,https://www.yakei-isan.jp/spot/detail.php?id=188,,,日本夜景遺産（ライトアップ夜景遺産）
+海田大橋,広島県広島市,34.3537,132.5024,https://www.yakei-isan.jp/spot/detail.php?id=190,,,日本夜景遺産（ライトアップ夜景遺産）
+備北イルミ,広島県庄原市,34.8389,132.9971,https://www.yakei-isan.jp/spot/detail.php?id=257,,,日本夜景遺産（ライトアップ夜景遺産）
+向島,広島県尾道市,34.3828,133.1841,https://www.yakei-isan.jp/spot/detail.php?id=321,,,日本夜景遺産（自然夜景遺産）
+おりづるタワー,広島県広島市中区,34.3957,132.4547,https://yakei.jp/japan/spot.php?i=orizurutower,,,yakei.jp掲載
+黄金山,広島県広島市南区,34.3671,132.4902,https://yakei.jp/japan/spot.php?i=ougonzan,,,yakei.jp掲載 / 夜景100選
+比治山公園,広島県広島市南区,34.3828,132.4712,https://yakei.jp/japan/spot.php?i=hijiyama,,,yakei.jp掲載
+二葉山平和塔,広島県広島市東区,34.4057,132.4780,https://yakei.jp/japan/spot.php?i=futaba,,,yakei.jp掲載
+清風台,広島県広島市東区,34.4235,132.5030,https://yakei.jp/japan/spot.php?i=seifudai,,,yakei.jp掲載
+牛田総合公園 見立山,広島県広島市東区,34.4178,132.4723,https://yakei.jp/japan/spot.php?i=ushita,,,yakei.jp掲載
+江波皿山公園,広島県広島市中区,34.3704,132.4328,https://yakei.jp/japan/spot.php?i=ebasarayama,,,yakei.jp掲載
+鈴が峰公園,広島県広島市西区,34.3823,132.3923,https://yakei.jp/japan/spot.php?i=suzugamine,,,yakei.jp掲載
+Kid's Bridge,広島県広島市西区,34.3905,132.4037,https://yakei.jp/japan/spot.php?i=kidsbridge,,,yakei.jp掲載
+竜王公園,広島県広島市西区,34.4148,132.4358,https://yakei.jp/japan/spot.php?i=ryuuou_park,,,yakei.jp掲載
+新山千手観音堂,広島県広島市西区,34.4064,132.4288,https://yakei.jp/japan/spot.php?i=senjyu,,,yakei.jp掲載
+己斐東第五公園,広島県広島市西区,34.4037,132.4280,https://yakei.jp/japan/spot.php?i=koihigashi,,,yakei.jp掲載
+千光寺頂上展望台 PEAK,広島県尾道市,34.4107,133.1969,https://yakei.jp/japan/spot.php?i=senkouji,,,yakei.jp掲載
+地王山フライトエリア,広島県福山市,34.5042,133.3293,https://yakei.jp/japan/spot.php?i=chiouyama,,,yakei.jp掲載
+火の山公園,山口県下関市,33.9722,130.9543,https://www.yakei-isan.jp/spot/detail.php?id=180|https://yakei.jp/japan/spot.php?i=hinoyama,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+竜王山公園,山口県山陽小野田市,33.9562,131.1617,https://www.yakei-isan.jp/spot/detail.php?id=182|https://yakei.jp/japan/spot.php?i=ryuouzan-park,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+晴海親水公園,山口県周南市晴海町6-3,34.0468,131.7918,https://www.yakei-isan.jp/spot/detail.php?id=183,,,日本夜景遺産（自然夜景遺産）
+海峡ゆめタワー,山口県下関市,33.9507,130.9270,https://www.yakei-isan.jp/spot/detail.php?id=184|https://yakei.jp/japan/spot.php?i=yume,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+山口七夕ちょうちんまつり,山口県山口市,34.1817,131.4739,https://www.yakei-isan.jp/spot/detail.php?id=185,,,日本夜景遺産（歴史文化夜景遺産）
+関門橋,山口県下関市／福岡県北九州市,33.9617,130.9510,https://www.yakei-isan.jp/spot/detail.php?id=187,,,日本夜景遺産（ライトアップ夜景遺産）
+周南冬のツリーまつり,山口県周南市,34.0542,131.8042,https://www.yakei-isan.jp/spot/detail.php?id=189,,,日本夜景遺産（ライトアップ夜景遺産）
+錦帯橋,山口県岩国市,34.1676,132.1743,https://www.yakei-isan.jp/spot/detail.php?id=258,,,日本夜景遺産（ライトアップ夜景遺産）
+壇之浦PA,山口県下関市,33.9633,130.9540,https://yakei.jp/japan/spot.php?i=dannoura-pa,,,yakei.jp掲載
+彦島南公園,山口県下関市,33.9170,130.9229,https://yakei.jp/japan/spot.php?i=hikojima,,,yakei.jp掲載
+戦場ヶ原公園,山口県下関市,33.9765,130.9318,https://yakei.jp/japan/spot.php?i=senjyou,,,yakei.jp掲載
+老の山公園,山口県下関市,33.9493,130.9050,https://yakei.jp/japan/spot.php?i=oinoyama,,,yakei.jp掲載
+彦島ナイス・ビューパーク,山口県下関市,33.9503,130.9035,https://yakei.jp/japan/spot.php?i=nice,,,yakei.jp掲載
+岩国山,山口県岩国市,34.1732,132.1719,https://yakei.jp/japan/spot.php?i=iwakuniyama,,,yakei.jp掲載
+愛宕神社,山口県岩国市,34.1467,132.2026,https://yakei.jp/japan/spot.php?i=atago_iwakuni,,,yakei.jp掲載
+雲海展望道路公園,山口県美祢市,34.1593,131.2007,https://yakei.jp/japan/spot.php?i=unkai,,,yakei.jp掲載
+大平山,山口県防府市,34.0715,131.6305,https://yakei.jp/japan/spot.php?i=oohirasan,,,yakei.jp掲載
+湯坂温泉郷,山口県周南市,,,https://crexgroup.com/ja/travel/niche/japan-top-100-night-views/,,,夜景100選
+眉山,徳島県徳島市,34.0608,134.4975,https://www.yakei-isan.jp/spot/detail.php?id=191,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+日峯大神子広域公園,徳島県徳島市,34.0309,134.5847,https://www.yakei-isan.jp/spot/detail.php?id=193|https://yakei.jp/japan/spot.php?i=hinomine-park,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+池田冬のオブジェ 「夢来人イルミネーション」,徳島県三好市,34.0269,133.8030,https://www.yakei-isan.jp/spot/detail.php?id=199,,,日本夜景遺産（ライトアップ夜景遺産）
+眉山,徳島県徳島市,34.0678,134.5381,https://yakei.jp/japan/spot.php?i=mayuyama,,,yakei.jp掲載
+眉山 花と鳥の展望広場,徳島県徳島市,34.0671,134.5342,https://yakei.jp/japan/spot.php?i=bizan-park,,,yakei.jp掲載
+西部公園,徳島県徳島市,34.0690,134.5146,https://yakei.jp/japan/spot.php?i=seibu-park,,,yakei.jp掲載
+妙見山,徳島県鳴門市,34.1783,134.6181,https://yakei.jp/japan/spot.php?i=myoumizan,,,yakei.jp掲載
+日峯神社,徳島県小松島市,34.0226,134.5818,https://yakei.jp/japan/spot.php?i=hinomine-shrine,,,yakei.jp掲載
+津峯スカイライン,徳島県阿南市,33.8951,134.6487,https://yakei.jp/japan/spot.php?i=tsunomine,,,yakei.jp掲載
+上板SA,徳島県板野郡上板町,34.1401,134.4089,https://yakei.jp/japan/spot.php?i=kamiita-sa,,,yakei.jp掲載
+向麻山公園,徳島県吉野川市,34.0690,134.3849,https://yakei.jp/japan/spot.php?i=kounoyama,,,yakei.jp掲載
+六地蔵展望台,徳島県吉野川市,34.0495,134.2923,https://yakei.jp/japan/spot.php?i=rokujizou,,,yakei.jp掲載
+美村が丘,徳島県美馬市,34.0970,134.1588,https://yakei.jp/japan/spot.php?i=mimura,,,yakei.jp掲載
+峯の久保展望台,徳島県三好市,34.0427,133.8140,https://yakei.jp/japan/spot.php?i=minenokubo,,,yakei.jp掲載
+馬場展望台,徳島県三好市,34.0337,133.7905,https://yakei.jp/japan/spot.php?i=umaba,,,yakei.jp掲載
+屋島獅子の霊巌,香川県高松市,34.3581,134.0903,https://www.yakei-isan.jp/spot/detail.php?id=192|https://yakei.jp/japan/spot.php?i=yashima,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+天使のすむ丘／サン・アンジェリーナ展望台,香川県綾歌郡宇多津町,34.3196,133.8240,https://www.yakei-isan.jp/spot/detail.php?id=194,,,日本夜景遺産（自然夜景遺産）
+ゴールドタワー,香川県綾歌郡宇多津町浜一番丁8-1,34.3115,133.8024,https://www.yakei-isan.jp/spot/detail.php?id=197,,,日本夜景遺産（施設型夜景遺産）
+瀬戸大橋／瀬戸大橋記念公園,香川県坂出市,34.3592,133.8089,https://www.yakei-isan.jp/spot/detail.php?id=198,,,日本夜景遺産（ライトアップ夜景遺産）
+レオマ光ワールド（レオマリゾート）,香川県丸亀市,34.2108,133.8717,https://www.yakei-isan.jp/spot/detail.php?id=200,,,日本夜景遺産（ライトアップ夜景遺産）
+高松港玉藻防波堤灯台,香川県高松市,34.3619,134.0442,https://www.yakei-isan.jp/spot/detail.php?id=240,,,日本夜景遺産（ライトアップ夜景遺産）
+国営讃岐まんのう公園 ウィンターファンタジー,香川県仲多度郡まんのう町,34.1652,133.8866,https://www.yakei-isan.jp/spot/detail.php?id=298,,,日本夜景遺産（ライトアップ夜景遺産）
+高松シンボルタワー,香川県高松市,34.3525,134.0464,https://yakei.jp/japan/spot.php?i=symbol,,,yakei.jp掲載
+サンライズテラス,香川県高松市,34.3571,134.0486,https://yakei.jp/japan/spot.php?i=sunrise-terrace,,,yakei.jp掲載
+屋島 談古嶺,香川県高松市,34.3598,134.1052,https://yakei.jp/japan/spot.php?i=yashima-dankorei,,,yakei.jp掲載
+八栗山 お迎え大師,香川県高松市,34.3590,134.1383,https://yakei.jp/japan/spot.php?i=yaguri,,,yakei.jp掲載
+峰山公園,香川県高松市,34.3383,134.0229,https://yakei.jp/japan/spot.php?i=mineyama,,,yakei.jp掲載
+姫塚,香川県高松市,34.3277,134.0278,https://yakei.jp/japan/spot.php?i=himeduka,,,yakei.jp掲載
+紫雲の広場,香川県高松市,34.3304,134.0335,https://yakei.jp/japan/spot.php?i=shiun,,,yakei.jp掲載
+オレンジパーク,香川県高松市,34.3378,133.9683,https://yakei.jp/japan/spot.php?i=orange,,,yakei.jp掲載
+勝賀農免道路竣功記念碑,香川県高松市,34.3388,133.9909,https://yakei.jp/japan/spot.php?i=katsuga,,,yakei.jp掲載
+津田の松原SA(上り),香川県さぬき市,34.2770,134.2650,https://yakei.jp/japan/spot.php?i=tsudanomatsubara,,,yakei.jp掲載
+白鳥中央公園,香川県東かがわ市,34.2304,134.3723,https://yakei.jp/japan/spot.php?i=shiratori-chuou,,,yakei.jp掲載
+具定展望台,愛媛県四国中央市,33.9577,133.5196,https://www.yakei-isan.jp/spot/detail.php?id=196,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+松山城,愛媛県松山市,33.8454,132.7621,https://www.yakei-isan.jp/spot/detail.php?id=259,,,日本夜景遺産（ライトアップ夜景遺産）
+松山総合公園 展望広場,愛媛県松山市,33.8431,132.7383,https://www.yakei-isan.jp/spot/detail.php?id=267|https://yakei.jp/japan/spot.php?i=matsuyama,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+伊予灘サービスエリア（SA）,愛媛県伊予市,33.7711,132.7538,https://www.yakei-isan.jp/spot/detail.php?id=308|https://yakei.jp/japan/spot.php?i=iyonada-sa,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+道後温泉 空の散歩道,愛媛県松山市,33.8517,132.7868,https://yakei.jp/japan/spot.php?i=soranosanpomichi,,,yakei.jp掲載
+道後公園,愛媛県松山市,33.8481,132.7867,https://yakei.jp/japan/spot.php?i=dougo_park,,,yakei.jp掲載
+道後平ニュータウン パノラマパーク,愛媛県松山市,33.8647,132.7858,https://yakei.jp/japan/spot.php?i=dougo,,,yakei.jp掲載
+瀬戸風峠分岐,愛媛県松山市,33.8644,132.7883,https://yakei.jp/japan/spot.php?i=setokaze,,,yakei.jp掲載
+瀬戸風峠,愛媛県松山市,33.8593,132.7917,https://yakei.jp/japan/spot.php?i=setokaze_pass,,,yakei.jp掲載
+松山空港 送迎デッキ,愛媛県松山市,33.8288,132.7041,https://yakei.jp/japan/spot.php?i=matsuyama-airport,,,yakei.jp掲載
+塩ヶ森ふるさと公園,愛媛県東温市,33.7847,132.9104,https://yakei.jp/japan/spot.php?i=shiogamori,,,yakei.jp掲載
+伊予灘ＳＡ（下り）,愛媛県伊予市,33.7721,132.7560,https://yakei.jp/japan/spot.php?i=iyonada-sa-down,,,yakei.jp掲載
+谷上山第２展望台,愛媛県伊予市,33.7454,132.7300,https://yakei.jp/japan/spot.php?i=tagamisan,,,yakei.jp掲載
+農免道路,愛媛県伊予市,33.7652,132.7453,https://yakei.jp/japan/spot.php?i=nomen-road,,,yakei.jp掲載
+亀老山展望公園,愛媛県今治市,34.1204,133.0337,https://yakei.jp/japan/spot.php?i=kirosantenbo,,,yakei.jp掲載
+近見山展望台,愛媛県今治市,34.0859,132.9718,https://yakei.jp/japan/spot.php?i=chikamizan,,,yakei.jp掲載
+高知城,高知県高知市,33.5608,133.5315,https://www.yakei-isan.jp/spot/detail.php?id=289,,,日本夜景遺産（ライトアップ夜景遺産）
+五台山公園,高知県高知市,33.5467,133.5741,https://yakei.jp/japan/spot.php?i=goshikidai,,,yakei.jp掲載 / 夜景100選
+筆山公園,高知県高知市,33.5510,133.5350,https://yakei.jp/japan/spot.php?i=hitsuzan,,,yakei.jp掲載
+正蓮寺,高知県高知市,33.5995,133.5511,https://yakei.jp/japan/spot.php?i=syorenji,,,yakei.jp掲載
+小坂峠見晴らしバス停,高知県高知市,33.5873,133.5506,https://yakei.jp/japan/spot.php?i=kosaka,,,yakei.jp掲載
+治国谷峠,高知県高知市,33.5315,133.5009,https://yakei.jp/japan/spot.php?i=jigokutani,,,yakei.jp掲載
+鴻ノ森,高知県高知市,33.5781,133.4964,https://yakei.jp/japan/spot.php?i=kounomori,,,yakei.jp掲載
+潮見台ニュータウン,高知県高知市,33.5558,133.6180,https://yakei.jp/japan/spot.php?i=shiomidai,,,yakei.jp掲載
+龍河洞スカイライン,高知県香南市,33.5742,133.7123,https://yakei.jp/japan/spot.php?i=ryugado,,,yakei.jp掲載
+荒瀬山展望台,高知県宿毛市,32.9328,132.7351,https://yakei.jp/japan/spot.php?i=araseyama,,,yakei.jp掲載
+平田公園,高知県宿毛市,32.9593,132.8022,https://yakei.jp/japan/spot.php?i=hirata-park,,,yakei.jp掲載
+為松公園,高知県四万十市,32.9958,132.9298,https://yakei.jp/japan/spot.php?i=tanematsu-park,,,yakei.jp掲載
+皿倉山,福岡県北九州市,33.8475,130.7796,https://www.yakei-isan.jp/spot/detail.php?id=201|https://yakei.jp/japan/spot.php?i=sarakura,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+油山 片江展望台,福岡県福岡市,33.5300,130.3576,https://www.yakei-isan.jp/spot/detail.php?id=211|https://yakei.jp/japan/spot.php?i=kataeyama,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+高塔山公園,福岡県北九州市,33.9045,130.7939,https://www.yakei-isan.jp/spot/detail.php?id=212|https://yakei.jp/japan/spot.php?i=takatou,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+足立公園,福岡県北九州市,33.8678,130.9006,https://www.yakei-isan.jp/spot/detail.php?id=215|https://yakei.jp/japan/spot.php?i=adachi,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+福岡タワー展望台,福岡県福岡市,33.5933,130.3493,https://www.yakei-isan.jp/spot/detail.php?id=216,,,日本夜景遺産（施設型夜景遺産）
+門司港レトロ展望室,福岡県北九州市,33.9484,130.9619,https://www.yakei-isan.jp/spot/detail.php?id=217,,,日本夜景遺産（施設型夜景遺産） / 夜景100選
+戸畑祇園大山笠,福岡県北九州市,33.8937,130.8271,https://www.yakei-isan.jp/spot/detail.php?id=219,,,日本夜景遺産（歴史文化夜景遺産）
+小倉イルミネーション,福岡県北九州市,33.8856,130.8800,https://www.yakei-isan.jp/spot/detail.php?id=222,,,日本夜景遺産（ライトアップ夜景遺産）
+博多ライトアップウォーク 博多千年煌夜,福岡県福岡市,33.5932,130.4085,https://www.yakei-isan.jp/spot/detail.php?id=229,,,日本夜景遺産（ライトアップ夜景遺産）
+和布刈公園 第二展望台,福岡県北九州市,33.9579,130.9640,https://www.yakei-isan.jp/spot/detail.php?id=260,,,日本夜景遺産（自然夜景遺産）
+若戸大橋,福岡県北九州市,33.9024,130.8156,https://www.yakei-isan.jp/spot/detail.php?id=268,,,日本夜景遺産（ライトアップ夜景遺産）
+小倉城,福岡県北九州市,33.8844,130.8695,https://www.yakei-isan.jp/spot/detail.php?id=283,,,日本夜景遺産（ライトアップ夜景遺産）
+小倉城竹あかり,福岡県北九州市,33.8844,130.8743,https://www.yakei-isan.jp/spot/detail.php?id=296,,,日本夜景遺産（ライトアップ夜景遺産）
+北九州工場夜景クルーズ,福岡県北九州市,33.8881,130.7963,https://www.yakei-isan.jp/spot/detail.php?id=297,,,日本夜景遺産（ライトアップ夜景遺産）
+門司港駅,福岡県北九州市,33.9451,130.9590,https://www.yakei-isan.jp/spot/detail.php?id=309,,,日本夜景遺産（ライトアップ夜景遺産）
+黒崎城跡（城山緑地）,福岡県北九州市,33.8710,130.7709,https://www.yakei-isan.jp/spot/detail.php?id=322,,,日本夜景遺産（自然夜景遺産）
+高良大社,福岡県久留米市,33.3016,130.5633,https://www.yakei-isan.jp/spot/detail.php?id=323,,,日本夜景遺産（自然夜景遺産）
+帆柱ふもと公園,福岡県北九州市八幡東区,33.8574,130.7967,https://yakei.jp/japan/spot.php?i=hobashira,,,yakei.jp掲載
+高炉台公園,福岡県北九州市八幡東区,33.8655,130.8154,https://yakei.jp/japan/spot.php?i=kourodai,,,yakei.jp掲載
+火野葦平文学碑,福岡県北九州市若松区,33.9022,130.7997,https://yakei.jp/japan/spot.php?i=hinoashihei,,,yakei.jp掲載
+北九州中央公園,福岡県北九州市戸畑区,33.8796,130.8390,https://yakei.jp/japan/spot.php?i=kitakyushu,,,yakei.jp掲載
+椎の木台公園,福岡県北九州市戸畑区,33.8847,130.8242,https://yakei.jp/japan/spot.php?i=kashinoki,,,yakei.jp掲載
+牧山展望公園,福岡県北九州市戸畑区,33.8865,130.8190,https://yakei.jp/japan/spot.php?i=makiyama-park,,,yakei.jp掲載
+都島展望公園,福岡県北九州市戸畑区,33.8899,130.8108,https://yakei.jp/japan/spot.php?i=miyako,,,yakei.jp掲載
+北九州市立美術館,福岡県北九州市戸畑区,33.8701,130.8264,https://yakei.jp/japan/spot.php?i=art,,,yakei.jp掲載
+足立山山麓,福岡県北九州市小倉北区,33.8549,130.9023,https://yakei.jp/japan/spot.php?i=adachi_road,,,yakei.jp掲載
+四王寺山 岩屋城跡,福岡県太宰府市,33.5257,130.5203,https://yakei.jp/japan/spot.php?i=iwayajoato,,,yakei.jp掲載
+佐賀インターナショナルバルーンフェスタ「ラ・モンゴルフィエ・ノクチューン」,佐賀県佐賀市,33.2523,130.2380,https://www.yakei-isan.jp/spot/detail.php?id=227,,,日本夜景遺産（ライトアップ夜景遺産）
+日本庭園 慧洲園ライトアップ,佐賀県武雄市,33.1850,130.0143,https://www.yakei-isan.jp/spot/detail.php?id=292,,,日本夜景遺産（ライトアップ夜景遺産）
+鏡山,佐賀県唐津市,33.4306,130.0181,https://yakei.jp/japan/spot.php?i=kagamiyama,,,yakei.jp掲載
+鏡山 ひれふり展望台,佐賀県唐津市,33.4308,130.0253,https://yakei.jp/japan/spot.php?i=hirehuri,,,yakei.jp掲載
+魚見台公園,佐賀県唐津市,33.4645,130.0418,https://yakei.jp/japan/spot.php?i=uomidai,,,yakei.jp掲載
+久里双水古墳公園,佐賀県唐津市,33.3965,129.9862,https://yakei.jp/japan/spot.php?i=kurisouzui,,,yakei.jp掲載
+竹の古場道路,佐賀県伊万里市,33.2747,129.8155,https://yakei.jp/japan/spot.php?i=takenokoba,,,yakei.jp掲載
+伊万里トラピスチヌ修道院近く,佐賀県伊万里市,33.2482,129.8673,https://yakei.jp/japan/spot.php?i=torapisuchinu,,,yakei.jp掲載
+腰岳中腹,佐賀県伊万里市,33.2566,129.8673,https://yakei.jp/japan/spot.php?i=koshidake,,,yakei.jp掲載
+城山公園,佐賀県伊万里市,33.2766,129.8794,https://yakei.jp/japan/spot.php?i=jyoyama_imari,,,yakei.jp掲載
+国見棚田公園,佐賀県西松浦郡有田町,33.2273,129.8200,https://yakei.jp/japan/spot.php?i=kunimi_tanada,,,yakei.jp掲載
+国見湖畔公園,佐賀県西松浦郡有田町,33.2175,129.8155,https://yakei.jp/japan/spot.php?i=kunimikohan,,,yakei.jp掲載
+国見道路 展望所,佐賀県西松浦郡有田町,33.2188,129.8170,https://yakei.jp/japan/spot.php?i=kunimi_road,,,yakei.jp掲載
+佐賀県庁 展望ホール（SAGA360）,佐賀県佐賀市,33.2493,130.2991,https://yakei.jp/japan/spot.php?i=saga,,,yakei.jp掲載
+朝日山公園,佐賀県鳥栖市,33.3653,130.4876,https://yakei.jp/japan/spot.php?i=asahiyama_saga,,,yakei.jp掲載
+稲佐山,長崎県長崎市,32.7559,129.8468,https://www.yakei-isan.jp/spot/detail.php?id=202|https://yakei.jp/japan/spot.php?i=inasayama,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+鍋冠山,長崎県長崎市,32.7296,129.8645,https://www.yakei-isan.jp/spot/detail.php?id=203|https://yakei.jp/japan/spot.php?i=nabeganmuri,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+弓張岳展望台,長崎県佐世保市,33.1794,129.6987,https://www.yakei-isan.jp/spot/detail.php?id=204,,,日本夜景遺産（自然夜景遺産） / 夜景100選
+長崎ランタンフェスティバル,長崎県長崎市,32.7410,129.8709,https://www.yakei-isan.jp/spot/detail.php?id=221,,,日本夜景遺産（ライトアップ夜景遺産）
+ハウステンボス 光の王国,長崎県佐世保市,33.0860,129.7862,https://www.yakei-isan.jp/spot/detail.php?id=223,,,日本夜景遺産（ライトアップ夜景遺産）
+土谷棚田の火祭り,長崎県松浦市,33.3847,129.8100,https://www.yakei-isan.jp/spot/detail.php?id=224,,,日本夜景遺産（ライトアップ夜景遺産）
+教会イルミネーション,長崎県新上五島町,32.9952,129.1133,https://www.yakei-isan.jp/spot/detail.php?id=225,,,日本夜景遺産（ライトアップ夜景遺産）
+女神大橋,長崎県長崎市,32.7218,129.8432,https://www.yakei-isan.jp/spot/detail.php?id=228|https://yakei.jp/japan/spot.php?i=megami_walk,,,日本夜景遺産（ライトアップ夜景遺産） / yakei.jp掲載
+グラバー園,長崎県長崎市,32.7356,129.8675,https://www.yakei-isan.jp/spot/detail.php?id=230,,,日本夜景遺産（ライトアップ夜景遺産）
+国宝・大浦天主堂,長崎県長崎市,32.7339,129.8693,https://www.yakei-isan.jp/spot/detail.php?id=232,,,日本夜景遺産（ライトアップ夜景遺産）
+風頭公園,長崎県長崎市,32.7461,129.8838,https://www.yakei-isan.jp/spot/detail.php?id=269,,,日本夜景遺産（自然夜景遺産）
+日本二十六聖人記念聖堂 聖フィリッポ教会,長崎県長崎市,32.7546,129.8693,https://www.yakei-isan.jp/spot/detail.php?id=324,,,日本夜景遺産（ライトアップ夜景遺産）
+長崎県庁 展望テラス,長崎県長崎市,32.7496,129.8674,https://yakei.jp/japan/spot.php?i=nagasaki-pref-terrace,,,yakei.jp掲載
+長崎県庁 2階テラス,長崎県長崎市,32.7499,129.8680,https://yakei.jp/japan/spot.php?i=nagasaki-pref-secondfloor,,,yakei.jp掲載
+おのうえの丘 展望デッキ,長崎県長崎市,32.7491,129.8671,https://yakei.jp/japan/spot.php?i=nagasaki-pref-deck,,,yakei.jp掲載
+長崎県庁 浦上川沿い,長崎県長崎市,32.7507,129.8669,https://yakei.jp/japan/spot.php?i=uragami,,,yakei.jp掲載
+長崎市役所 展望フロア,長崎県長崎市,32.7494,129.8795,https://yakei.jp/japan/spot.php?i=nagasaki-cityhall,,,yakei.jp掲載
+長崎県美術館 屋上庭園,長崎県長崎市,32.7415,129.8703,https://yakei.jp/japan/spot.php?i=nagasaki,,,yakei.jp掲載
+女神大橋,長崎県長崎市,32.7180,129.8561,https://yakei.jp/japan/spot.php?i=megami,,,yakei.jp掲載
+グラバースカイロード,長崎県長崎市,32.7327,129.8700,https://yakei.jp/japan/spot.php?i=glover,,,yakei.jp掲載
+大浦展望公園,長崎県長崎市,32.7333,129.8709,https://yakei.jp/japan/spot.php?i=oouratenbo,,,yakei.jp掲載
+鉢巻山,長崎県大村市,32.9768,129.9721,https://yakei.jp/japan/spot.php?i=hachimakiyama,,,yakei.jp掲載
+熊本城,熊本県熊本市,32.8062,130.7036,https://www.yakei-isan.jp/spot/detail.php?id=220,,,日本夜景遺産（ライトアップ夜景遺産）
+阿蘇ファームランド 星のイルミネーション,熊本県阿蘇市,32.8967,130.9995,https://www.yakei-isan.jp/spot/detail.php?id=226,,,日本夜景遺産（ライトアップ夜景遺産）
+熊本暮らし人まつり みずあかり,熊本県熊本市,32.8007,130.7001,https://www.yakei-isan.jp/spot/detail.php?id=231,,,日本夜景遺産（ライトアップ夜景遺産）
+山鹿灯籠浪漫・百華百彩,熊本県山鹿市,33.0147,130.6880,https://www.yakei-isan.jp/spot/detail.php?id=262,,,日本夜景遺産（ライトアップ夜景遺産）
+小国町 光と自然の競演（鍋ヶ滝・下城滝・鍋釜滝・下城の大イチョウ）,熊本県阿蘇郡小国町,33.1472,131.0167,https://www.yakei-isan.jp/spot/detail.php?id=301,,,日本夜景遺産（ライトアップ夜景遺産）
+金峰山,熊本県熊本市西区,32.8096,130.6375,https://yakei.jp/japan/spot.php?i=kinbozan,,,yakei.jp掲載
+花岡山,熊本県熊本市西区,32.7965,130.6860,https://yakei.jp/japan/spot.php?i=hanaokayama,,,yakei.jp掲載
+祈りの丘記念公園,熊本県熊本市西区,32.7878,130.6683,https://yakei.jp/japan/spot.php?i=inori,,,yakei.jp掲載
+本妙寺公園,熊本県熊本市西区,32.8179,130.6840,https://yakei.jp/japan/spot.php?i=honmyouji,,,yakei.jp掲載
+サクラマチクマモト 屋上ガーデン,熊本県熊本市中央区,32.8002,130.7040,https://yakei.jp/japan/spot.php?i=sakura-machi,,,yakei.jp掲載
+熊本市役所 14階展望ロビー,熊本県熊本市中央区,32.8030,130.7078,https://yakei.jp/japan/spot.php?i=kumamoto,,,yakei.jp掲載 / 夜景100選
+立田山配水池前,熊本県熊本市中央区,32.8221,130.7283,https://yakei.jp/japan/spot.php?i=tasudayama_haisuichi,,,yakei.jp掲載
+神園山,熊本県熊本市東区,32.8397,130.7871,https://yakei.jp/japan/spot.php?i=kouzono,,,yakei.jp掲載
+ビオトープ立田の杜 第二公園,熊本県熊本市北区,32.8291,130.7458,https://yakei.jp/japan/spot.php?i=tatsuda,,,yakei.jp掲載
+立田もえぎ台 堂ノ前公園上,熊本県熊本市北区,32.8334,130.7519,https://yakei.jp/japan/spot.php?i=moegi,,,yakei.jp掲載
+龍田御野立所公園,熊本県熊本市北区,32.8341,130.7521,https://yakei.jp/japan/spot.php?i=onodatesho,,,yakei.jp掲載
+桃田運動公園 玉名天望館,熊本県玉名市,32.9183,130.5700,https://yakei.jp/japan/spot.php?i=tamana,,,yakei.jp掲載
+十文字原展望台,大分県別府市,33.3295,131.4547,https://www.yakei-isan.jp/spot/detail.php?id=205|https://yakei.jp/japan/spot.php?i=jyumonji,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+湯けむり展望台,大分県別府市,33.3151,131.4768,https://www.yakei-isan.jp/spot/detail.php?id=210|https://yakei.jp/japan/spot.php?i=yukemuri,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載 / 夜景100選
+別府湾サービスエリア,大分県別府市,33.3356,131.4614,https://www.yakei-isan.jp/spot/detail.php?id=213|https://yakei.jp/japan/spot.php?i=beppuwan-sa,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+八面山,大分県中津市,33.5104,131.2080,https://www.yakei-isan.jp/spot/detail.php?id=214,,,日本夜景遺産（自然夜景遺産）
+グローバルタワー,大分県別府市,33.2825,131.4785,https://www.yakei-isan.jp/spot/detail.php?id=218|https://yakei.jp/japan/spot.php?i=global,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+うすき竹宵,大分県臼杵市,33.1166,131.7975,https://www.yakei-isan.jp/spot/detail.php?id=261,,,日本夜景遺産（ライトアップ夜景遺産）
+別府タワー ライトアップ,大分県別府市,33.2818,131.5033,https://www.yakei-isan.jp/spot/detail.php?id=287|https://yakei.jp/japan/spot.php?i=beppu_tower,,,日本夜景遺産（ライトアップ夜景遺産） / yakei.jp掲載
+世界農業遺産・田染荘 千年のきらめき,大分県豊後高田市,33.5104,131.4998,https://www.yakei-isan.jp/spot/detail.php?id=290,,,日本夜景遺産（ライトアップ夜景遺産）
+鶴見岳,大分県別府市,33.2860,131.4326,https://yakei.jp/japan/spot.php?i=tsurumidake,,,yakei.jp掲載
+大観山町,大分県別府市,33.3160,131.4855,https://yakei.jp/japan/spot.php?i=daikanyama,,,yakei.jp掲載
+平和記念塔,大分県別府市,33.3026,131.4849,https://yakei.jp/japan/spot.php?i=heiwakinen,,,yakei.jp掲載
+鉄輪,大分県別府市,33.3178,131.4598,https://yakei.jp/japan/spot.php?i=kannawa,,,yakei.jp掲載
+ラクテンチ,大分県別府市,33.2760,131.4813,https://yakei.jp/japan/spot.php?i=rakutenchi,,,yakei.jp掲載
+豊海公園,大分県別府市,33.3388,131.4863,https://yakei.jp/japan/spot.php?i=toyomi,,,yakei.jp掲載
+セイコーエプソン前,大分県別府市,33.3363,131.4893,https://yakei.jp/japan/spot.php?i=epson,,,yakei.jp掲載
+ホルトホール大分 屋上公園,大分県大分市,33.2307,131.6055,https://yakei.jp/japan/spot.php?i=jcom,,,yakei.jp掲載
+愛宕山公園,宮崎県延岡市,32.5587,131.6467,https://www.yakei-isan.jp/spot/detail.php?id=206|https://yakei.jp/japan/spot.php?i=atagoyama-park,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+高千穂峡ライトアップ,宮崎県西臼杵郡高千穂町,32.7022,131.2985,https://www.yakei-isan.jp/spot/detail.php?id=233,,,日本夜景遺産（ライトアップ夜景遺産）
+シーガイア シェラトン・グランデ・オーシャンリゾート,宮崎県宮崎市,31.9590,131.4700,https://yakei.jp/japan/spot.php?i=seagaia,,,yakei.jp掲載
+宮崎空港 飛行機のある展望公園,宮崎県宮崎市,31.8728,131.4413,https://yakei.jp/japan/spot.php?i=miyazaki_airport,,,yakei.jp掲載
+青島パーキング,宮崎県宮崎市,31.7970,131.4661,https://yakei.jp/japan/spot.php?i=aoshima,,,yakei.jp掲載
+城山公園,宮崎県宮崎市,31.7930,131.4755,https://yakei.jp/japan/spot.php?i=jyouyama,,,yakei.jp掲載
+久峰総合公園,宮崎県宮崎市,32.0243,131.4618,https://yakei.jp/japan/spot.php?i=hisamine,,,yakei.jp掲載
+米ノ山,宮崎県日向市,32.4204,131.6626,https://yakei.jp/japan/spot.php?i=komenoyama,,,yakei.jp掲載
+都農ワイナリー,宮崎県児湯郡都農町,32.2754,131.5529,https://yakei.jp/japan/spot.php?i=tsuno,,,yakei.jp掲載
+南郷城跡,宮崎県日南市,31.5515,131.3718,https://yakei.jp/japan/spot.php?i=nango,,,yakei.jp掲載
+道の駅 なんごう,宮崎県日南市,31.5016,131.3763,https://yakei.jp/japan/spot.php?i=nango_road,,,yakei.jp掲載
+金御岳公園,宮崎県都城市,31.6629,131.0790,https://yakei.jp/japan/spot.php?i=kaminedake,,,yakei.jp掲載
+母智丘公園,宮崎県都城市,31.7504,131.0102,https://yakei.jp/japan/spot.php?i=mochio,,,yakei.jp掲載
+城山展望台,鹿児島県鹿児島市,31.5959,130.5483,https://www.yakei-isan.jp/spot/detail.php?id=207|https://yakei.jp/japan/spot.php?i=siroyama-view,,,日本夜景遺産（自然夜景遺産） / yakei.jp掲載
+鹿児島県庁 展望ロビー,鹿児島県鹿児島市,31.5600,130.5559,https://www.yakei-isan.jp/spot/detail.php?id=270|https://yakei.jp/japan/spot.php?i=kagoshima,,,日本夜景遺産（施設型夜景遺産） / yakei.jp掲載
+多賀山公園,鹿児島県鹿児島市,31.6064,130.5693,https://yakei.jp/japan/spot.php?i=tagayama,,,yakei.jp掲載
+川辺,鹿児島県鹿児島市,31.4629,130.4902,https://yakei.jp/japan/spot.php?i=kawabe,,,yakei.jp掲載
+錦江湾公園,鹿児島県鹿児島市,31.4621,130.5065,https://yakei.jp/japan/spot.php?i=kinkowan,,,yakei.jp掲載
+須々原展望台,鹿児島県鹿児島市,31.4662,130.4801,https://yakei.jp/japan/spot.php?i=susuhara,,,yakei.jp掲載
+錫山展望台,鹿児島県鹿児島市,31.4997,130.4745,https://yakei.jp/japan/spot.php?i=suzuyama,,,yakei.jp掲載
+湯之平展望所,鹿児島県鹿児島市,31.5915,130.6299,https://yakei.jp/japan/spot.php?i=yunohira,,,yakei.jp掲載
+溶岩なぎさ公園足湯,鹿児島県鹿児島市,31.5908,130.5928,https://yakei.jp/japan/spot.php?i=yougan,,,yakei.jp掲載
+烏島展望所,鹿児島県鹿児島市,31.5820,130.6008,https://yakei.jp/japan/spot.php?i=karasujima,,,yakei.jp掲載
+桜島自然恐竜公園,鹿児島県鹿児島市,31.5923,130.6018,https://yakei.jp/japan/spot.php?i=dinosaurs,,,yakei.jp掲載
+城山公園,鹿児島県霧島市,31.7406,130.7825,https://yakei.jp/japan/spot.php?i=shiroyama-kokubu,,,yakei.jp掲載
+せんだい宇宙館,鹿児島県薩摩川内市,31.8240,130.3398,https://yakei.jp/japan/spot.php?i=sendaiuchukan,,,yakei.jp掲載
+嘉数高台公園,沖縄県宜野湾市,26.2587,127.7348,https://www.yakei-isan.jp/spot/detail.php?id=208,,,日本夜景遺産（自然夜景遺産）
+エメラルドの海が見える展望台,沖縄県石垣市,24.3717,124.1482,https://www.yakei-isan.jp/spot/detail.php?id=209,,,日本夜景遺産（自然夜景遺産）
+東南植物楽園「ひかりの散歩道」,沖縄県沖縄市,26.3756,127.8044,https://www.yakei-isan.jp/spot/detail.php?id=241,,,日本夜景遺産（ライトアップ夜景遺産）
+琉球ランタンフェスティバル,沖縄県読谷村,26.4127,127.7235,https://www.yakei-isan.jp/spot/detail.php?id=271,,,日本夜景遺産（歴史文化夜景遺産）
+浦添大公園,沖縄県浦添市,26.2499,127.7224,https://www.yakei-isan.jp/spot/detail.php?id=272,,,日本夜景遺産（自然夜景遺産）
+首里城 西のアザナ,沖縄県那覇市,26.2172,127.7173,https://yakei.jp/japan/spot.php?i=syuri_azana,,,yakei.jp掲載
+首里城 物見台,沖縄県那覇市,26.2163,127.7186,https://yakei.jp/japan/spot.php?i=syuri_monomi,,,yakei.jp掲載
+雨乞嶽,沖縄県那覇市,26.2137,127.7209,https://yakei.jp/japan/spot.php?i=amagoi,,,yakei.jp掲載
+大石公園,沖縄県那覇市,26.2081,127.7054,https://yakei.jp/japan/spot.php?i=ooishi_park,,,yakei.jp掲載
+寒川緑地,沖縄県那覇市,26.2169,127.7117,https://yakei.jp/japan/spot.php?i=samukawa,,,yakei.jp掲載
+首里カトリック教会付近,沖縄県那覇市,26.2131,127.7212,https://yakei.jp/japan/spot.php?i=syuri,,,yakei.jp掲載
+がじゃんびら公園,沖縄県那覇市,26.2038,127.6671,https://yakei.jp/japan/spot.php?i=gajyanbira,,,yakei.jp掲載
+虎瀬公園,沖縄県那覇市,26.2231,127.7226,https://yakei.jp/japan/spot.php?i=torase,,,yakei.jp掲載
+上間中央公園,沖縄県那覇市,26.2003,127.7090,https://yakei.jp/japan/spot.php?i=uema,,,yakei.jp掲載
+繁多川公園,沖縄県那覇市,26.2127,127.7138,https://yakei.jp/japan/spot.php?i=hantagawa,,,yakei.jp掲載
+安里配水池公園,沖縄県那覇市,26.2223,127.6965,https://yakei.jp/japan/spot.php?i=asato,,,yakei.jp掲載
+黄金森公園,沖縄県那覇市,26.2260,127.6905,https://yakei.jp/japan/spot.php?i=kuganimui,,,yakei.jp掲載
+瀬長島 展望エリア,沖縄県豊見城市,26.1746,127.6427,https://yakei.jp/japan/spot.php?i=senaga-deck,,,yakei.jp掲載
