@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#0b1020">
+  <title>夜景ログ</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="lib/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="views">
+    <!-- マップ -->
+    <section id="view-map" class="view active">
+      <div id="map"></div>
+      <div class="map-top">
+        <form id="search-form" class="search" autocomplete="off">
+          <input id="search-input" type="search" enterkeyhint="search" placeholder="地名・施設名で検索">
+          <button type="submit" class="search-btn" aria-label="検索">
+            <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+          </button>
+        </form>
+        <div id="search-results" class="search-results" hidden></div>
+        <div class="progress-chip" id="map-progress"></div>
+      </div>
+      <div class="fab-col">
+        <button class="fab" id="btn-night" aria-label="夜モード切替" title="夜モード">
+          <svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+        </button>
+        <button class="fab" id="btn-locate" aria-label="現在地" title="現在地">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="8"/></svg>
+        </button>
+        <button class="fab fab-gold" id="btn-add-here" aria-label="現在地を登録" title="現在地を登録">
+          <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+      </div>
+      <div class="hint" id="map-hint">地図を長押しすると、その場所を登録できます</div>
+    </section>
+
+    <!-- 一覧 -->
+    <section id="view-list" class="view">
+      <header class="page-head">
+        <h1>夜景リスト</h1>
+        <div class="progress-big">
+          <div class="progress-text" id="list-progress"></div>
+          <div class="bar"><div class="bar-fill" id="list-bar"></div></div>
+        </div>
+        <div class="controls">
+          <div class="seg" id="filter-seg" role="tablist">
+            <button data-filter="all" class="on">すべて</button>
+            <button data-filter="visited">行った</button>
+            <button data-filter="todo">まだ</button>
+          </div>
+          <select id="sort-select" aria-label="並べ替え">
+            <option value="created">登録順</option>
+            <option value="name">名前順</option>
+            <option value="visited">行った日順</option>
+          </select>
+        </div>
+      </header>
+      <ul id="spot-list" class="spot-list"></ul>
+      <p id="list-empty" class="empty" hidden></p>
+    </section>
+
+    <!-- 設定 -->
+    <section id="view-settings" class="view">
+      <header class="page-head"><h1>設定</h1></header>
+      <div class="settings">
+        <div class="card" id="review-card" hidden>
+          <h2>要確認（位置が見つからなかった行）</h2>
+          <p class="small">「地図で指定」で場所を決めると登録されます。</p>
+          <ul id="review-list" class="review-list"></ul>
+        </div>
+
+        <div class="card">
+          <h2>CSVで一括追加</h2>
+          <p class="small">UTF-8 のCSV。列は<br><code>名前,住所,緯度,経度,関連URL,行った,行った日,メモ</code><br>
+            必須は名前だけ。緯度経度が空なら住所→名前の順で位置を検索します。URLは <code>|</code> 区切り。同じ名前で位置が約100m以内の夜景地は重複としてスキップします。</p>
+          <div class="btn-row">
+            <label class="btn btn-gold file-btn">CSVを選ぶ<input type="file" id="csv-file" accept=".csv,text/csv,text/plain" hidden></label>
+            <button class="btn" id="btn-template">ひな形CSVをダウンロード</button>
+          </div>
+          <div id="import-area"></div>
+          <p class="small" style="margin-top:12px">サイトに <code>data/spots.csv</code> を置くと、アプリを開いたときに未登録の夜景地だけ自動で追加します（登録済みの夜景地や「行った」は変わりません）。</p>
+        </div>
+
+        <div class="card">
+          <h2>データ移行</h2>
+          <p class="small">機種変更やURLの変更でデータを引っ越すときに使います。書き出したCSVを、移行先の「CSVで一括追加」で読み込んでください（バックアップにもなります）。</p>
+          <div class="btn-row"><button class="btn" id="btn-export">CSVで書き出し</button></div>
+        </div>
+
+        <div class="card">
+          <h2>地図</h2>
+          <p class="small" id="map-source-info"></p>
+          <div class="btn-row"><button class="btn" id="btn-retry-carto">CARTOの地図を再試行</button></div>
+        </div>
+
+        <div class="card">
+          <h2>このアプリについて</h2>
+          <p class="small">夜景ログ v1.0<br>
+            地図：© OpenStreetMap contributors © CARTO ／ 国土地理院<br>
+            検索：Nominatim（© OpenStreetMap contributors）<br>
+            登録数：<span id="about-count">0</span> か所</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar" id="tabbar">
+    <button data-view="map" class="on">
+      <svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg>
+      <span>マップ</span>
+    </button>
+    <button data-view="list">
+      <svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg>
+      <span>一覧</span>
+    </button>
+    <button data-view="settings">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg>
+      <span>設定</span>
+    </button>
+  </nav>
+
+  <!-- 詳細 -->
+  <div class="modal sheet" id="detail" hidden>
+    <div class="sheet-body" id="detail-body"></div>
+  </div>
+
+  <!-- 登録・編集 -->
+  <div class="modal full" id="form-modal" hidden>
+    <header class="modal-head">
+      <button class="icon-btn" data-close aria-label="閉じる"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <h2 id="form-title">夜景地を登録</h2>
+      <button class="btn btn-gold btn-sm" id="form-save">保存</button>
+    </header>
+    <form id="spot-form" class="form" autocomplete="off">
+      <label class="field"><span>名前 <em>必須</em></span><input name="name" required placeholder="例：函館山"></label>
+      <div class="field">
+        <span>位置</span>
+        <div class="pos-row">
+          <div class="pos-text" id="form-pos">未設定</div>
+          <button type="button" class="btn btn-sm" id="form-pick">地図で指定</button>
+        </div>
+      </div>
+      <label class="field"><span>住所</span>
+        <div class="input-with-btn">
+          <input name="address" placeholder="例：北海道函館市">
+          <button type="button" class="btn btn-sm" id="form-revgeo">位置から入力</button>
+        </div>
+      </label>
+      <div class="field">
+        <span>関連サイトのURL</span>
+        <div id="form-urls" class="url-inputs"></div>
+        <button type="button" class="btn btn-sm btn-ghost" id="form-add-url">＋ URLを追加</button>
+      </div>
+      <div class="field">
+        <label class="check"><input type="checkbox" name="visited"><span>行った</span></label>
+        <input type="date" name="visitedDate" class="date-input">
+      </div>
+      <label class="field"><span>メモ</span><textarea name="memo" rows="4" placeholder="ベストな時間、駐車場、撮影ポイントなど"></textarea></label>
+    </form>
+  </div>
+
+  <!-- 位置を指定するモード -->
+  <div class="picker" id="picker" hidden>
+    <div class="picker-cross"><svg viewBox="0 0 40 52"><path d="M20 2C10 2 2 10 2 20c0 13 18 30 18 30s18-17 18-30C38 10 30 2 20 2Z"/><circle cx="20" cy="20" r="6"/></svg></div>
+    <div class="picker-bar">
+      <p>地図を動かして、ピンの先を夜景地に合わせてください</p>
+      <div class="btn-row">
+        <button class="btn" id="picker-cancel">キャンセル</button>
+        <button class="btn btn-gold" id="picker-ok">この位置にする</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="lib/leaflet.js"></script>
+  <script src="config.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
